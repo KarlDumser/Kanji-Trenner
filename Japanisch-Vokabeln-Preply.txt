@@ -1,0 +1,721 @@
+#separator:tab
+#html:false
+見かける		flüchtig sehen, erblicken	最近彼女を見かけない。  Ich habe sie in letzter Zeit nicht gesehen.
+始まる		anfangen, beginnen	その試合は何時に始まりますか。 Um wie viel Uhr beginnt das Spiel?
+緊急	きんきゅう	Dringlichkeit, Eiligkeit	緊急連絡先は何番ですか。 Wie lautet die Notfallkontaktnummer?
+洪水	こうずい	Hochwasser, Überschwemmung, Flut	洪水がその村を飲み込んでしまった。 Eine Flut verschlang das Dorf.
+褒める	ほめる	loben	ヘレンはみんなにほめられて顔を赤くした。 Helen errötete bei jedem Kompliment.
+快適	かいてき	angenehm, erfreulich	気候は快適です。 Das Klima ist angenehm.
+畳	たたみ	Tatami	もう畳の上に座るのには慣れました。 Ich bin es schon gewohnt, auf Tatami zu sitzen.
+流行る	はやる	populär sein, Mode werden, in Mode sein	近頃どんな曲が流行ってますか。 Was für Lieder sind in letzter Zeit angesagt?
+時給	じきゅう	Stundenlohn	
+宗教	しゅうきょう	Religion, Glaube	
+涼しい	すずしい	kühl, frisch, erfrischend	
+時速	じそく	Geschwindigkeit (pro Stunde)	
+約	やく	ungefähr, etwa, rund, circa	その値段は約５０ドルだった。 Es kostete ungefähr 50 Dollar.
+そわそわする		unruhig sein, nervös sein (sich nicht konzentrieren können.)	彼はいつもそわそわしている。 Er ist immer zappelig.
+せかせか		unruhig sein, gehetzt sein	彼はいつもせかせか歩いている。– Er geht immer hektisch umher.
+くっ付く		anhängen, anhaften, kleben an	ぬれた衣装(いしょう)が彼女の体にくっついていた。 Die nasse Kleidung klebte an ihrem Körper.
+怪我	けが	sich verletzen	ラグビーをしているとき、彼はけがをした。Er verletzte sich beim Rugby Spielen.
+北陸新幹線	ほくりくしんかんせん	Hokuriku-Shinkansen	
+海鮮	かいせん	frische Meeresfrüchte	
+被害	ひがい	Schadennehmen, Erleiden eines Schadens	
+前期	ぜんき	die erste Jahreshälfte	
+後期	こうき	letztes Halbjahr, zweites Halbjahr, Wintersemester	
+複雑	ふくざつ	kompliziert, komplex	あれはとても複雑な機械だ Es ist eine sehr komplexe Maschine.
+抽象的	ちゅうしょうてき	abstrakt	あなたの説明は私には抽象的すぎます。 Ihre Erklärung ist mir zu abstrakt.
+微笑む	ほほえむ	lächeln	アリスは微笑んだ。 Alice lächelte.
+同窓会	どうそうかい	Mitschülerverein (Schule), Klassentreffen	同窓会の日取りを決めた。 Wir haben den Termin für das Klassentreffen festgelegt.
+階級	かいきゅう	Rang, soziale Schicht	彼は中流階級の出だ。 Er kommt aus dem Mittelstand.
+義務教育	ぎむきょういく	Pflichtausbildung, Schulpflicht	日本では義務教育があります。 In Japan gibt es Schulpflicht.
+喘息	ぜんそく	Asthma	喘息の発作が起きました。  Ich hatte einen Asthmaanfall.
+花粉症	かふんしょう	Heuschnupfen	かわいそうにその子は花粉症に悩んでいる。 Das arme Kind leidet an Heuschnupfen.
+芝	しば	Rasen	母は私に芝を刈るように言った。 Mama hat mir gesagt, daß ich den Rasen mähen soll.
+一軒家	いっけんや	einsam gelegenes Haus	森の近くに一軒家がある。 In der Nähe des Waldes steht ein einsames Haus.
+木造	もくぞう	hölzern	どちらかといえば木造住宅に住みたい。 Wenn überhaupt, würde ich lieber in einem Holzhaus wohnen.
+頑丈	がんじょう	solide	このベッドは頑丈そうです。Dieses Bett sieht robust aus.
+体育の日	たいいくのひ	Tag des Sportes (am zweiten Montag im Oktober)	体育の日は運動をします。 Am Sporttag macht man Sport.
+３連休	さんれんきゅう	drei aufeinander folgende Feiertage	
+混雑	こんざつ	überfüllt sein, drängen, Rummel	その道は車で混雑している。 Die Straße ist voller Autos.
+植物園	しょくぶつえん	botanischer Garten	その植物園は薔薇の花が満開だった。  Der botanische Garten blühte in voller Blüte mit Rosenblumen.
+衆議院	しゅうぎいん	Unterhaus (des japan. Parlaments)	
+参議院	さんぎいん	(japanisches) Oberhaus	
+乾燥	かんそう	Trockenheit	椎茸を乾燥させて保存します。 Shiitake-Pilze trocknen und lagern.
+寒天	かんてん	Winterhimmel	
+接続	せつぞく	verbinden, Verbindung	インターネットの接続が遮断された。 Meine Internetverbindung wurde unterbrochen.
+継続	けいぞく	fortdauern, dauern, fortsetzen, fortführen	裁判は１０日間継続して行われた。 Der Prozess dauerte 10 Tage.
+兎に角	とにかく	jedenfalls, auf alle Fälle, auf jeden Fall	とにかく有難う。 Vielen Dank trotzdem.
+交代	こうたい	Ablösung, Schichtwechsel, Auswechslung (oft: Personen ersetzen sich)	選手を交代した。Der Spieler wurde ausgewechselt.
+相当	そうとう	passend, angemessen, geeignet, beträchtlich, ziemlich	相当高齢である。 Er ist ziemlich alt.
+芝刈り	しばかり	Rasenmähen	
+どんぶりこ		plumps, rumms	どんぶりこ、どんぶりこ、桃が流れてきました。 Plumps, plumps, ein Pfirsich kam angeschwommen.
+びっくり仰天	びっくりぎょうてん	sich heftig erschrecken, sehr erstaunt werden	そのニュースに彼はびっくり仰天した。 Er war überrascht von den Nachrichten.
+鬼退治	おにたいじ	Dämonenausrottung, Teufelsvertreibung	
+どうか		please	どうかドアを閉めてくれませんか。 Bitte schließen Sie die Tür.
+乱暴	らんぼう	Gewalttätigkeit, grob	道具を乱暴に扱(あつか)うな。 Geh nicht so grob mit dem Werkzeug um!
+あっちこっち		hier und dort	彼はあちこち歩いた。 Er lief hin und her.
+仕方がない	しかたがない	nicht zu ändern, unvermeidbar	待つより他に仕方がなかった。 Es blieb nichts anderes übrig, als zu warten.
+溶ける	とける	schmelzen, sich lösen, sich auflösen	砂糖は水に溶ける。 Zucker löst sich in Wasser.
+平方	へいほう	Quadrat(-meter)	彼の牧草地は20平方キロも広がってる。 Seine Weide erstreckt sich über 20 Quadratkilometer.
+体育館	たいいくかん	Turnhalle, Fitnessstudio	体育館でバスケットをしました。 Wir spielten Basketball im Fitnessstudio.
+厳しい	きびしい	streng, hart	今年の冬は厳しい寒さです。 – Dieser Winter ist sehr streng kalt.
+ガス		Gas	
+定期券	ていきけん	Zeitfahrkarte, Monatskarte, Saisonkarte, Dauerkarte	私の定期券は３月３１日で期限が切れる。 Meine Monatskarte läuft am 31.3. aus.
+注射	ちゅうしゃ	eine Spritze geben, Impfung	麻酔(ますい)の注射をします。 Ich gebe Ihnen eine Betäubungsspritze.
+射る	いる	schießen	彼はその鹿めがけて矢を射た。 Er feuerte einen Pfeil auf den Hirsch.
+捕手	ほしゅ	Catcher, Fänger (Baseball term)	
+蝙蝠	こうもり	Fledermaus	あれが蝙蝠ですか。Is that a bat?
+乾かす	かわかす	trocknen, austrocknen	どうして髪を乾かしているの。 Warum trocknest du dir die Haare?
+祝福	しゅくふく	Glück wünschen	司祭は幸せな二人の結婚を祝福した。 Der Priester segnete die Heirat des glücklichen Paars.
+あっという間に	あっというまに	im Nu, im Handumdrehen, in einem kurzen Augenblick	休暇はあっという間に終わった。 Die Ferien sind im Nu vorbeigegangen.
+大騒ぎ	おおさわぎ	großer Lärm, großer Tumult	人前で大騒ぎするな。 Machen Sie keine großen Aufregung vor den Menschen
+草むら	くさむら	dichtes Grasfeld, Busch, Gebüsch	
+騒ぐ	さわぐ	lärmen, Krach machen	その少年は騒ぎ始めた。 Der Junge begann Lärm zu machen.
+年老いる	としおいる	alt werden, altern	彼は年老いた。Er ist alt geworden.
+湿度	しつど	Luftfeuchtigkeit	今日の湿度は高いです。 Die Luftfeuchtigkeit ist heute hoch.
+銭湯	せんとう	öffentliches Badehaus	週末に銭湯へ行きました。 Am Wochenende bin ich ins Badehaus gegangen.
+ウォシュレット		Washlet-Toilette	日本のウォシュレットは便利です。 Japanische Washlet-Toiletten sind praktisch.
+すっぴん		ungeschminkt	今日はすっぴんです。 Heute bin ich ungeschminkt.
+十二単	じゅうにひとえ	traditionelle Hofrobe	彼女は十二単を着ています。 Sie trägt eine Jūnihitoe.
+握り寿司	にぎりずし	Nigiri-Sushi	握り寿司が好きです。 Ich mag Nigiri-Sushi.
+～してみました		… ausprobiert	日本語で話してみました。 Ich habe versucht, auf Japanisch zu sprechen.
+～してみたい		… ausprobieren wollen	日本に行ってみたいです。 Ich möchte versuchen, nach Japan zu reisen.
+美容院	びよういん	Friseursalon (für Frauen)	美容院に行きました。 Ich bin in den Friseursalon gegangen.
+理容室	りようしつ	Herrenfriseur	彼は理容室へ行きます Er geht zum Herrenfriseur.
+ヘアカット		Haarschnitt	ヘアカットをしました。 Ich habe einen Haarschnitt bekommen.
+ひげそり		Rasur (Bart rasieren)	ひげそりをしました。 Ich habe mich rasiert.
+ヘアマッサージ		Kopfmassage	ヘアマッサージは気持ちいいです。 Die Kopfmassage ist angenehm.
+洗髪	せんぱつ	Haarewaschen	洗髪をしました。 Ich habe meine Haare gewaschen.
+列に並ぶ	れつにならぶ	in einer Reihe anstehen	バスの前で列に並びます。 Ich stelle mich vor dem Bus in die Reihe.
+砂糖がいっぱいついている	さとうがいっぱいついている	mit viel Zucker bedeckt	このケーキは砂糖がいっぱいついています。 Dieser Kuchen ist mit viel Zucker bedeckt.
+髭	ひげ	Bart	彼は長い髭があります。 Er hat einen langen Bart.
+作物	さくもつ	Erntepflanzen / Feldfrüchte	この村の作物は米です。Die Feldfrucht dieses Dorfes ist Reis.
+実り	みのり	Ernte, Ertrag	今年は実りが多いです。 Dieses Jahr ist die Ernte reich.
+延々と	えんえんと	endlos, sehr lange	彼は延々と話しました。 Er hat endlos geredet.
+集める	あつめる	sammeln	シールを集めています。 Ich sammle Aufkleber.
+～どころではない		nicht in der Lage sein, an etwas zu denken / dafür keine Zeit haben	雨がひどくて、出かけるどころではありません。Wegen des starken Regens konnte ich nicht ausgehen.
+あやまろうともしない		nicht einmal versuchen, sich zu entschuldigen	彼はあやまろうともしませんでした。Er hat nicht einmal versucht, sich zu entschuldigen.
+様子がない	ようすがない	kein Anzeichen, dass etwas passiert	雨が降る様子がありません。Es sieht nicht so aus, als würde es regnen.
+必死	ひっし	verzweifelt, mit aller Kraft, extrem beschäftigt	彼は必死に働いています。Er arbeitet verzweifelt hart.
+余裕	よゆう	Luft / Spielraum (Zeit, Geld, Gefühl)	今は時間の余裕がありません。Im Moment habe ich keine Zeitreserven.
+せっかく		mit Mühe, extra, extra umsonst	せっかく来たのに、店は閉まっていました。Obwohl ich extra gekommen bin, war der Laden geschlossen.
+盗まれる	ぬすまれる	bestohlen werden	電車で財布を盗まれました。Mein Geldbeutel wurde im Zug gestohlen.
+亡くなる	なくなる	sterben (höflich)	祖父は去年亡くなりました。Mein Großvater ist letztes Jahr gestorben.
+ドキュメンタリー番組	どきゅめんたりーばんぐみ	Dokumentarsendung	ドキュメンタリー番組を見ました。Ich habe eine Dokumentarsendung gesehen.
+冷奴	ひややっこ	kalter Tofu	夏に冷奴を食べます。Im Sommer esse ich kalten Tofu.
+紫キャベツ	むらさききゃべつ	Rotkohl	紫キャベツのサラダを食べました。Ich habe einen Rotkohlsalat gegessen.
+～ように言われた		angewiesen werden, etwas zu tun	明日の会議は中止にするように言われました。Mir wurde gesagt, die morgige Besprechung abzusagen.
+中止にする	ちゅうしにする	absagen, einstellen	イベントを中止にしました。Ich habe die Veranstaltung abgesagt.
+奥さま	おくさま	Ehefrau (höflich)	田中さんの奥さまに会いました。Ich habe die Ehefrau von Herrn Tanaka getroffen.
+ご存じですか	ごぞんじですか	Wissen Sie?/Kennen Sie? (höflich)	この店をご存じですか？Kennen Sie dieses Geschäft?
+存じております	ぞんじております	ich weiß (sehr höflich)	はい、存じております。Ja, ich weiß es.
+右車線	みぎしゃせん	rechte Fahrspur	右車線を走っています。Ich fahre auf der rechten Spur.
+拝見した	はいけんした	angesehen (sehr höflich)	資料を拝見しました。 Ich habe die Unterlagen angesehen.
+ご覧になる	ごらんになる	ansehen (höflich)	先生は映画をご覧になりました。Der Lehrer hat den Film angesehen.
+来られる	こられる	kommen können / kommen (höflich)	明日、来られますか？Können Sie morgen kommen?
+大雨	おおあめ	starker Regen	昨日は大雨でした。Gestern gab es starken Regen.
+出勤	しゅっきん	zur Arbeit gehen	朝7時に出勤します。Ich gehe um 7 Uhr zur Arbeit.
+志望校	しぼうこう	Wunschschule	私の志望校は東京大学です。Meine Wunschschule ist die Universität Tokio.
+無駄遣い	むだづかい	Geldverschwendung	お金の無駄遣いをしません。Ich verschwende kein Geld.
+相手	あいて	Gesprächspartner / Gegenüber	彼は強い相手です。Er ist ein starker Gegner.
+面接	めんせつ	Bewerbungsgespräch	明日、面接があります。Morgen habe ich ein Bewerbungsgespräch.
+印象	いんしょう	Eindruck	彼の第一印象はよかったです。Mein erster Eindruck von ihm war gut.
+明けましておめでとうございます	あけましておめでとうございます	Frohes neues Jahr	明けましておめでとうございます。Frohes neues Jahr.
+今年もよろしくお願いいたします	ことしもよろしくおねがいいたします	Bitte auch dieses Jahr gut mit mir umgehen	今年もよろしくお願いいたします。 Ich freue mich auch dieses Jahr auf die Zusammenarbeit.
+私は６人兄弟の末っ子です	わたしはろくにんきょうだいのすえっこです	Ich bin das jüngste von sechs Geschwistern	私は６人兄弟の末っ子です。Ich bin das jüngste von sechs Geschwistern.
+大晦日	おおみそか	Silvester (31. Dezember)	大晦日にそばを食べました。An Silvester habe ich Soba gegessen.
+土地	とち	Grundstück / Land	祖父(そふ)はこの土地を持っています。Mein Großvater besitzt dieses Land.
+茶室	ちゃしつ	Teehaus / Teeraum	茶室でお茶を飲みました。Ich habe im Teeraum Tee getrunken.
+初日の出	はつひので	erster Sonnenaufgang des Jahres	初日の出を見に行きました。Ich bin gegangen, um den ersten Sonnenaufgang des Jahres zu sehen.
+真に受ける	まにうける	etwas zu ernst nehmen	冗談を真に受けてしまいました。Ich habe den Witz zu ernst genommen.
+元旦	がんたん	Neujahrsmorgen (1. Januar)	元旦に神社へ行きました。Am Neujahrsmorgen bin ich zum Schrein gegangen.
+せめて		wenigstens, zumindest	せめて水だけでも飲みたいです。Wenigstens möchte ich Wasser trinken.
+わずらわされず Plain: 煩(わずら)わす		ohne gestört zu werden	誰にもわずらわされずに過ごしたいです。Ich möchte die Zeit verbringen, ohne gestört zu werden.
+人並みに	ひとなみに	wie andere Menschen / durchschnittlich	人並みに幸せになりたいです。Ich möchte wie andere Menschen glücklich werden.
+矛盾	むじゅん	Widerspruch	彼の話には矛盾があります。In seiner Geschichte gibt es einen Widerspruch.
+邪魔	じゃま	Störung / im Weg sein	勉強の邪魔をしないでください。Bitte störe mein Lernen nicht.
+お邪魔します	おじゃまします	Entschuldigung fürs Hineinstören / Höfliche Begrüßung beim Eintreten	お邪魔します。Entschuldigung für die Störung (beim Eintreten).
+うんざり		satt haben	もううんざりです！ Ich habe es komplett satt!
+今日中に	きょうじゅうに	bis heute / heute noch	今日中に宿題を終わらせます。Ich beende die Hausaufgaben noch heute.
+入賞	にゅうしょう	Auszeichnung, Preis gewinnen	彼はコンテストで入賞しました。Er hat bei einem Wettbewerb einen Preis gewonnen.
+入金	にゅうきん	Geldeingang	口座にお金が入金されました。Das Geld wurde auf das Konto eingezahlt.
+入場料	にゅうじょうりょう	Eintrittsgebühr	この博物館は入場料が必要です。Für dieses Museum braucht man Eintritt.
+奨学金	しょうがくきん	Stipendium	奨学金をもらっています。Ich bekomme ein Stipendium.
+偶然	ぐうぜん	Zufall	駅で偶然友だちに会いました。Am Bahnhof habe ich zufällig einen Freund getroffen.
+おめかしする		sich schick machen	パーティーのためにおめかししました。Ich habe mich für die Party schick gemacht.
+嫌な予感	いやなよかん	ungutes Gefühl	嫌な予感がします。Ich habe ein ungutes Gefühl.
+とっくに		schon längst	彼はとっくに帰りました。Er ist schon längst nach Hause gegangen.
+道草を食う	みちくさをくう	einen Umweg machen / trödeln	学校の帰りに道草を食いました。Auf dem Heimweg von der Schule habe ich getrödelt.
+留守番	るすばん	auf das Haus aufpassen / daheim bleiben	子どもが家で留守番をしています。Das Kind passt zu Hause auf.
+散らかる	ちらかる	unordentlich werden	部屋が散らかりました。Das Zimmer ist unordentlich geworden.
+僕んち	ぼくんち	mein Zuhause (kindliche/lockere Sprache)	今日は僕んちに来ますか？Kommst du heute zu mir nach Hause?
+わたしんち		mein Zuhause (locker)	週末はわたしんちで映画を見ました。Am Wochenende habe ich bei mir zu Hause einen Film geschaut.
+きみんち		dein Zuhause (locker)	明日はきみんちに行きます。Morgen gehe ich zu dir nach Hause.
+焼き立て	やきたて	frisch gebacken	焼き立てのパンはおいしいです。Frisch gebackenes Brot ist lecker.
+お化け屋敷	おばけやしき	Geisterhaus	遊園地でお化け屋敷に入りました。Im Freizeitpark bin ich in ein Geisterhaus gegangen.
+下水道	げすいどう	Kanalisation	この町には下水道があります。Diese Stadt hat eine Kanalisation.
+避難	ひなん	Evakuierung	住民は安全な場所に避難しました。Die Bewohner wurden an einen sicheren Ort evakuiert.
+首相	しゅしょう	Premierminister	首相が会見をしました。Der Premierminister hat eine Pressekonferenz gegeben.
+貸し切り	かしきり	privat	貸し切り温泉に入りました。Ich bin in ein privates Onsen gegangen.
+撒く	まく	verstreuen / verteilen	庭に水をまきました。Ich habe Wasser im Garten verteilt.
+節分	せつぶん	Setsubun-Fest	節分に豆(まめ)をまきました。An Setsubun habe ich Bohnen geworfen.
+相撲	すもう	Sumō	相撲をテレビで見ました。Ich habe Sumō im Fernsehen gesehen.
+横綱	よこづな	Großmeister im Sumō	彼は横綱になりました。Er wurde Yokozuna.
+立春	りっしゅん	Frühlingsanfang	立春になりました。Es ist Frühlingsanfang.
+延期する	えんきする	verschieben	会議を延期しました。
+大雪	おおゆき	starker Schneefall	今日は大雪が降っています。Heute fällt starker Schnee.
+地方	ちほう	Region	近畿地方で雪が降りました。In der Kinki-Region hat es geschneit.
+積雪	せきせつ	Schneedecke	積雪が多いです。Die Schneedecke ist dick.
+寒気	かんき	Kaltluft	強い寒気が来ています。Starke Kaltluft ist angekommen.
+積もりました	つもりました	hat sich angesammelt	雪がたくさん積もりました。Der Schnee hat sich stark angesammelt.
+警戒	けいかい	Vorsicht, Alarmbereitschaft	大雪に警戒してください。Bitte seien Sie vorsichtig wegen des starken Schnees.
+着雪	ちゃくせつ	Schneeanlagerung	電線に着雪しました。An den Stromleitungen hat sich Schnee angesammelt.
+伴う	ともなう	begleiten, mit sich bringen	寒気に雪が伴いました。Die Kaltluft brachte Schnee mit sich.
+倒木	とうぼく	umgestürzter Baum	倒木で道がふさがれました。Ein umgestürzter Baum blockierte die Straße.
+雪崩	なだれ	Lawine	山で雪崩が起きました。In den Bergen ist eine Lawine abgegangen.
+半年	はんとし	ein halbes Jahr	半年日本に住みました。Ich habe ein halbes Jahr in Japan gelebt.
+総務省	そうむしょう	Ministerium für Verwaltung und Kommunikation	総務省が発表しました。Das Ministerium hat etwas bekannt gegeben.
+経営	けいえい	Geschäftsführung, Betrieb	会社を経営しています。Ich leite eine Firma.
+反対する	はんたいする	widersprechen, dagegen sein	その意見に反対します。Ich bin gegen diese Meinung.
+患者	かんじゃ	Patient	その患者はもう元気です。Der Patient ist schon wieder gesund.
+風しん	ふうしん	Röteln	風しんにかかりました。Ich habe Röteln bekommen.
+免疫	めんえき	Immunität / Abwehrkraft	体には免疫があります。Der Körper hat Abwehrkräfte.
+はしか		Masern	子どもがはしかにかかりました。Ein Kind hat Masern bekommen.
+移る	うつる	sich anstecken / übertragen werden	風邪が友だちに移りました。Die Erkältung hat sich auf meinen Freund übertragen.
+生産	せいさん	Produktion / Herstellung	この工場で車を生産しています。In dieser Fabrik werden Autos hergestellt.
+妊婦	にんぷ	schwangere Frau	妊婦さんは席に座りました。Die schwangere Frau hat sich hingesetzt.
+工事中	こうじちゅう	im Bau / in Bauarbeiten	この道は工事中です。Diese Straße ist im Bau.
+救急車	きゅうきゅうしゃ	Krankenwagen	救急車を呼びました。Ich habe einen Krankenwagen gerufen.
+薬局	やっきょく	Apotheke	薬局で薬を買いました。Ich habe in der Apotheke Medizin gekauft.
+阪神	はんしん	Hanshin (Region/Bezeichnung)	阪神地方は大きな地震がありました。In der Hanshin-Region gab es ein großes Erdbeben.
+淡路	あわじ	Awaji (Insel/Region)	淡路島に行きました。Ich bin auf die Insel Awaji gefahren.
+大震災	だいしんさい	große Erdbebenkatastrophe	大震災の被害は大きかったです。 – Die Schäden der großen Erdbebenkatastrophe waren enorm.
+塗る	ぬる	streichen / anmalen	壁にペンキを塗りました。Ich habe die Wand gestrichen.
+体調	たいちょう	Gesundheitszustand	今日は体調がいいです。Heute geht es mir gesundheitlich gut.
+色が薄くなる	いろがうすくなる	Farbe wird blass	この服は色が薄くなりました。Die Farbe dieser Kleidung ist blasser geworden.
+真っ青	まっさお	tiefblau / ganz blau	空が真っ青です。Der Himmel ist tiefblau.
+台詞	せりふ	gesprochener Text / Dialog	この映画のセリフが好きです。Ich mag die Dialoge dieses Films.
+勤務中	きんむちゅう	während der Arbeit	勤務中にスマホを使いません。Während der Arbeit benutze ich kein Handy.
+居眠りする	いねむりする	einnicken, kurz schlafen	授業中に居眠りしました。Ich bin im Unterricht eingenickt.
+注意される	ちゅういされる	ermahnt / gewarnt werden	先生に注意されました。Ich wurde vom Lehrer ermahnt.
+開けておく	あけておく	offen lassen	窓を開けておきます。Ich lasse das Fenster offen.
+開けてある	あけてある	offen sein (Zustand)	窓が開けてあります。Das Fenster ist offen.
+2025年度	2025ねんど	Geschäftsjahr 2025	2025年度から新しい制度が始まります。Ab dem Geschäftsjahr 2025 beginnt ein neues System.
+美術	びじゅつ	Kunst	美術の授業が好きです。Ich mag den Kunstunterricht.
+技術	ぎじゅつ	Technik	新しい技術が発達しました。Neue Technik hat sich entwickelt.
+博物館	はくぶつかん	Museum	博物館に行きました。Ich bin ins Museum gegangen.
+席を外す	せきをはずす	(kurz) den Platz verlassen	すみません、少し席を外します。Entschuldigen Sie, ich verlasse kurz meinen Platz.
+確かめる	たしかめる	überprüfen, sicherstellen	情報を確かめます。Ich überprüfe die Informationen.
+お待ちしております		wir warten (höflich)	ロビーでお待ちしております。 Wir warten in der Lobby auf Sie.
+～どころか		ganz im Gegenteil / nicht nur … sondern sogar …	忙しくて、旅行どころか休む時間もありません。Ich bin so beschäftigt, dass ich nicht einmal Zeit zum Ausruhen habe.
+わかめ		Seetang	わかめの味噌汁を飲みました。Ich habe Wakame-Misosuppe getrunken.
+技能実習生	ぎのうじっしゅうせい	technischer Praktikant / Auszubildender (im Betrieb)	兄は技能実習生として働いています。Mein Bruder arbeitet als technischer Praktikant.
+拝見する	はいけんする	ansehen (sehr höflich, über sich selbst)	ポートを拝見しました。Ich habe den Bericht (höflich) angeschaut.
+介護	かいご	Pflege	介護の仕事をしています。Ich arbeite in der Pflege.
+建設	けんせつ	Bauwesen	建設の現場で働いています。Ich arbeite auf einer Baustelle.
+宿泊	しゅくはく	Unterkunft / Übernachtung	ここで宿泊します。Ich übernachte hier.
+林業	りんぎょう	Forstwirtschaft	祖父は林業の仕事をしています。Mein Großvater arbeitet in der Forstwirtschaft.
+幼稚園	ようちえん	Kindergarten	子どもは幼稚園に通っています。Mein Kind geht in den Kindergarten.
+保育園	ほいくえん	Kinderkrippe / Kinderbetreuung	娘は保育園に行っています。Meine Tochter geht in die Kinderkrippe.
+迎える	むかえる	etwas erleben / begrüßen / erreichen (Zeitpunkt)	卒業式を迎えました。Das Abschlussfest ist gekommen.
+強調	きょうちょう	Betonung / Hervorhebung	先生は大切なことを強調しました。Der Lehrer hat wichtige Punkte betont.
+～なんてどう？		Wie wäre es mit …?	映画なんてどう？Wie wäre es mit einem Film?
+離れる	はなれる	entfernt sein	学校は家からどのくらい離れていますか？Wie weit ist die Schule von deinem Haus entfernt?
+まさに		genau, ganz genau	これはまさに私が探していた本です。Das ist genau das Buch, das ich gesucht habe.
+～をはく		(Kleidung anziehen: Beine/Füße)	靴をはいています。Ich trage Schuhe.
+～をかぶる		(etwas auf dem Kopf tragen)	帽子をかぶっています。Ich trage eine Mütze.
+～をかける		(Brille etc. tragen)	メガネをかけています。Ich trage eine Brille.
+～を着る	きる	(Oberkörper-Kleidung anziehen)	ジャケットを着ています。Ich trage eine Jacke.
+ネクタイを締める	ねくたいをしめる	eine Krawatte binden	父は毎日ネクタイを締めます。Mein Vater bindet jeden Tag eine Krawatte.
+イヤリングをつける		Ohrringe tragen	イヤリングをつけています。Ich trage Ohrringe.
+～せいで		wegen (negativ)	雨のせいで電車が遅れました。Wegen des Regens hatte der Zug Verspätung.
+～おかげで		dank (positiv)	先生のおかげで日本語が上手になりました。Dank des Lehrers ist mein Japanisch besser geworden.
+経営に関して	けいえいにかんして	bezüglich des Managements	会社の経営に関して話しました。Ich habe über die Unternehmensführung gesprochen.
+維持	いじ	beibehalten, erhalten	健康を維持しています。Ich erhalte meine Gesundheit.
+シャイ		schüchtern	彼はとてもシャイです。Er ist sehr schüchtern.
+恥ずかしがり屋	はずかしがりや	schüchterner Mensch	妹は恥ずかしがり屋です。Meine Schwester ist schüchtern.
+宅配ドライバー	たくはいどらいばー	Paketfahrer	宅配ドライバーが来ました。Der Paketfahrer ist gekommen.
+置き配	おきはい	Paket abstellen	玄関に置き配しました。Das Paket wurde vor der Tür abgelegt.
+翌日	よくじつ	der nächste Tag	翌日に連絡しました。Am nächsten Tag habe ich Kontakt aufgenommen.
+万が一	まんがいち	falls (schlimmer Fall)	万が一の場合は連絡してください。Für den Notfall kontaktieren Sie mich.
+～ものだ		etwas ist natürlich / normal	誰でも勉強は疲れるものです。Für jeden ist Lernen anstrengend.
+～ておく		etwas im Voraus tun	チケットを買っておきます。Ich kaufe die Tickets im Voraus.
+休憩する	きゅうけいする	eine Pause machen	勉強の途中で休憩します。Ich mache in der Mitte des Lernens eine Pause.
+こまめに		regelmäßig, in kurzen Abständen	こまめに水を飲みましょう。Lass uns regelmäßig Wasser trinken.
+運ばれた	はこばれた	wurde transportiert	けが人は病院に運ばれました。Die verletzte Person wurde ins Krankenhaus gebracht.
+倒れ	たおれ	umfallen / zusammenbrechen	彼は急に倒れました。Er ist plötzlich umgefallen.
+気象台	きしょうだい	Wetteramt	気象台が注意報を出しました。Das Wetteramt gab eine Warnung heraus.
+文部科学省	もんぶかがくしょう	Bildungsministerium	文部科学省が発表しました。Das Ministerium hat etwas bekannt gegeben.
+学校のグラウンド		Schulhof / Sportplatz	子どもたちが学校のグラウンドで遊んでいます。Die Kinder spielen auf dem Schulhof.
+雷	かみなり	Donner / Blitz	雷の音が聞こえました。Ich habe Donner gehört.
+自然	しぜん	Natur	自然がとてもきれいです。Die Natur ist sehr schön.
+メリット		Vorteil	この仕事にはメリットがあります。Diese Arbeit hat Vorteile.
+デメリット		Nachteil	この計画にはデメリットもあります。Dieser Plan hat auch Nachteile.
+ぐっすり		fest (schlafen)	昨日はぐっすり寝ました。Gestern habe ich tief und fest geschlafen.
+どんどん		immer mehr, schnell hintereinander	日本語がどんどん上達しています。Mein Japanisch wird immer besser.
+久石譲	ひさいしじょう	Joe Hisaishi (Komponist)	久石譲の音楽が好きです。Ich mag die Musik von Joe Hisaishi.
+擬音語	ぎおんご	Lautmalereien (Geräuschwörter)	日本語には擬音語がたくさんあります。Im Japanischen gibt es viele Lautmalereien.
+オノマトペ		Lautmalerei	オノマトペを勉強しています。Ich lerne Lautmalereien.
+ホタテ		Kammmuschel	レストランでホタテを食べました。Ich habe im Restaurant Kammmuscheln gegessen.
+ヒラメ		Flunder	ヒラメの刺身を食べました。Ich habe Flunder als Sashimi gegessen.
+...に...		alle ...	夜は2時間に1本、電車が来ます。Nachts kommt alle zwei Stunden ein Zug.
+夜中	よなか	mitten in der Nacht	夜中に目が覚めました。Ich bin mitten in der Nacht aufgewacht.
+ホームページ上	ほーむぺーじじょう	auf der Webseite	ホームページ上で確認します。Ich prüfe es auf der Webseite.
+各国	かっこく	verschiedene Länder	各国の文化を学びます。Ich lerne die Kulturen verschiedener Länder.
+検討	けんとう	Überlegung / prüfen	その案を検討します。Ich prüfe diesen Vorschlag.
+祝日	しゅくじつ	Feiertag	今日は祝日です。Heute ist ein Feiertag.
+昭和の日	しょうわのひ	Shōwa-Tag (29. April)	4月29日は昭和の日です。Der 29. April ist der Shōwa-Tag.
+憲法記念日	けんぽうきねんび	Verfassungstag	5月3日は憲法記念日です。Der 3. Mai ist der Verfassungstag.
+みどりの日	みどりのひ	Tag des Grüns (4. Mai)	5月4日はみどりの日です。Der 4. Mai ist der Tag des Grüns.
+ゴールデンウィーク		Golden Week	ゴールデンウィークに実家へ帰ります。In der Golden Week fahre ich nach Hause.
+ころころ		rollendes Geräusch/Bewegung (lautmalerisch)	ボールがころころ転がりました。Der Ball rollte leicht davon.
+党首	とうしゅ	Parteivorsitzender	党首が記者会見をしました。Der Parteivorsitzende hielt eine Pressekonferenz.
+機関	きかん	Organisation, Behörde	政府の機関で働いています。Ich arbeite in einer staatlichen Behörde.
+重大	じゅうだい	schwerwiegend, ernst	重大な問題です。Es ist ein ernstes Problem.
+打撃	だげき	Schlag, Schaden	会社は大きな打撃を受けました。Die Firma erlitt großen Schaden.
+連邦	れんぽう	Bundesstaat / Föderation	連邦政府が発表しました。Die Bundesregierung gab etwas bekannt.
+憲法	けんぽう	Verfassung	憲法を守ることは大切です。Die Verfassung zu schützen ist wichtig.
+右翼過激派	うよくかげきは	rechtsextreme Gruppe	右翼過激派が問題になっています。Rechtsextreme Gruppen sind ein Problem geworden.
+偽装	ぎそう	Tarnung, Vortäuschung	偽装工作が発覚しました。Eine Täuschung wurde aufgedeckt.
+極右	きょくう	extreme Rechte	極右の活動が増えています。Aktivitäten der extremen Rechten nehmen zu.
+認定	にんてい	Anerkennung, offizielle Feststellung	国に認定されました。Es wurde staatlich anerkannt.
+懸念	けねん	Sorge, Bedenken	国民の間に懸念があります。In der Bevölkerung gibt es Bedenken.
+移民	いみん	Einwanderung; Einwanderer	この国には多くの移民が暮らしている。 – In diesem Land leben viele Einwanderer.
+難民	なんみん	Flüchtling	難民を支援しています。Ich unterstütze Flüchtlinge.
+政策	せいさく	Politik, Maßnahme	新しい政策を発表しました。Eine neue Politik wurde angekündigt.
+掲げる	かかげる	hochhalten, als Ziel verkünden	目標を掲げています。Sie haben ein Ziel verkündet.
+支持	しじ	Unterstützung	多くの人に支持されています。Es wird von vielen Menschen unterstützt.
+右派政党	うはせいとう	rechtsgerichtete Partei	右派政党が議席を増やしました。Eine rechtsgerichtete Partei gewann mehr Sitze.
+意見	いけん	Meinung	自分の意見を言いました。Ich habe meine Meinung gesagt.
+深まる	ふかまる	sich vertiefen	友情が深まりました。Die Freundschaft hat sich vertieft.
+不満	ふまん	Unzufriedenheit	不満を感じています。Ich verspürt Unzufriedenheit.
+背景	はいけい	Hintergrund	事件の背景を調べています。Ich untersuche den Hintergrund des Vorfalls.
+躍進	やくしん	rasanter Aufstieg	チームが大きく躍進しました。Das Team machte einen großen Sprung nach vorn.
+活躍	かつやく	aktive Rolle, Erfolg	彼は世界で活躍しています。Er ist erfolgreich in der Welt aktiv.
+世論調査	よろんちょうさ	Meinungsumfrage	世論調査の結果が出ました。Die Ergebnisse der Umfrage wurden veröffentlicht.
+支持率	しじりつ	Zustimmungsrate	支持率が上がりました。Die Zustimmungsrate ist gestiegen.
+首位	しゅい	erster Platz	このチームが首位です。Dieses Team ist auf dem ersten Platz.
+過激派	かげきは	extremistisches Lager	過激派の活動が問題になっています。Aktivitäten extremistischer Gruppen sind problematisch.
+監視	かんし	Überwachung, Beobachtung	警察が監視しています。Die Polizei überwacht etwas.
+憲法擁護庁	けんぽうようごちょう	Amt zum Schutz der Verfassung	憲法擁護庁が調査をしています。Das Verfassungsschutzamt führt Untersuchungen durch.
+否定的	ひていてき	negativ eingestellt	彼はその案に否定的です。Er ist diesem Vorschlag gegenüber negativ eingestellt.
+言動	げんどう	Worte und Taten	彼の言動が問題になりました。Seine Worte und Taten wurden zum Problem.
+基づく	もとづく	basieren auf	この計画は法律に基づいています。Dieser Plan basiert auf dem Gesetz.
+秩序	ちつじょ	Ordnung	社会の秩序を守ります。Die Ordnung der Gesellschaft wird geschützt.
+損ねる	そこねる	beschädigen, verlieren	信頼を損ねました。Ich habe das Vertrauen beschädigt.
+強まる	つよまる	stärker werden	風が強まりました。Der Wind wurde stärker.
+構成	こうせい	Aufbau, Zusammensetzung	チームは5人で構成されています。Das Team besteht aus fünf Personen.
+営業部	えいぎょうぶ	Verkaufsabteilung	営業部に配属されました。Ich wurde der Verkaufsabteilung zugeteilt.
+御中	おんちゅう	an (Firma/Abteilung)	山田商事 御中An die Firma Yamada
+雑貨	ざっか	Haushaltswaren / Alltagswaren	雑貨を売っています。Ich verkaufe Haushaltswaren.
+アジア各国	あじあかっこく	verschiedene Länder Asiens	アジア各国に輸出しています。Wir exportieren in viele asiatische Länder.
+取り扱い	とりあつかい	Umgang mit / Vertrieb von	食品の取り扱いをしています。Wir vertreiben Lebensmittel.
+何卒	なにとぞ	(sehr höflich) „bitte sehr“	何卒よろしくお願いいたします。Ich bitte Sie höflich darum.
+敬具	けいぐ	freundliche Grußformel im Brief	敬具Mit freundlichen Grüßen
+山田商事 営業部 御中  お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。  ご確認のほど、何卒よろしくお願いいたします。  敬具		An die Firma Yamada – Verkaufsabteilung,   vielen Dank für Ihre Unterstützung.  Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt.   Wir bitten um Ihre freundliche Prüfung.   Mit freundlichen Grüßen	
+心地よい	ここちよい	angenehm	今日は天気がよくて心地よいです。 – Heute ist das Wetter gut und angenehm.
+母の日	ははのひ	Muttertag	母の日に花をあげました。 – Am Muttertag habe ich Blumen geschenkt.
+カーネーション	–	Nelke	カーネーションを買いました。 – Ich habe Nelken gekauft.
+花瓶	かびん	Blumenvase	花瓶に花を入れました。 – Ich habe Blumen in die Vase gestellt.
+分裂	ぶんれつ	Spaltung	そのグループは分裂しました。 – Diese Gruppe hat sich gespalten.
+交通手段	こうつうしゅだん	Verkehrsmittel	私の交通手段は電車です。 – Mein Verkehrsmittel ist der Zug.
+移動	いどう	Fortbewegung	バスで移動します。 – Ich bewege mich mit dem Bus.
+きちんと	–	ordentlich, korrekt	きちんと宿題をしました。 – Ich habe die Hausaufgaben ordentlich gemacht.
+範囲	はんい	Bereich	これは試験の範囲です。 – Das ist der Bereich für die Prüfung.
+閉店	へいてん	Geschäftsschluss	あの店は閉店しました。 – Dieser Laden hat geschlossen.
+～らしい	–	anscheinend, dem Hörensagen nach	彼は来ないらしいです。 – Anscheinend kommt er nicht.
+気分転換	きぶんてんかん	Stimmungswechsel	散歩して気分転換しました。 – Ich bin spazieren gegangen, um meinen Kopf frei zu bekommen.
+認める	みとめる	anerkennen	先生は努力を認めました。 – Der Lehrer erkannte die Mühe an.
+認めない	みとめない	nicht anerkennen	彼はミスを認めません。 – Er erkennt den Fehler nicht an.
+攻撃	こうげき	Angriff	突然攻撃されました。 – Ich wurde plötzlich angegriffen.
+強制送還	きょうせいそうかん	Abschiebung	不法滞在で強制送還されました。 – Wegen illegalen Aufenthalts wurde er abgeschoben.
+刑務所	けいむしょ	Gefängnis	彼は刑務所に入れられました。 – Er wurde ins Gefängnis gebracht.
+無効	むこう	ungültig	このチケットは無効です。 – Dieses Ticket ist ungültig.
+呼吸	こきゅう	Atmung	深く呼吸してください。 – Bitte atmen Sie tief ein.
+冷やす	ひやす	kühlen	足を冷やしました。 – Ich habe meinen Fuß gekühlt.
+冷やしておく	ひやしておく	im Voraus kühlen	水を冷やしておきます。 – Ich kühle das Wasser im Voraus.
+包丁	ほうちょう	Küchenmesser	包丁で野菜を切りました。 – Ich habe Gemüse mit dem Küchenmesser geschnitten.
+熱湯	ねっとう	kochendes Wasser	熱湯に気をつけてください。 – Bitte passen Sie bei kochendem Wasser auf.
+冷たい	つめたい	kalt	この水は冷たいです。 – Dieses Wasser ist kalt.
+栄養	えいよう	Nährstoffe	野菜には栄養があります。 – Gemüse enthalten Nährstoffe.
+右下	みぎした	unten rechts	右下を見てください。 – Schauen Sie nach unten rechts.
+案内	あんない	Information / Führung	駅で案内を見ました。 – Ich habe die Information am Bahnhof gesehen.
+一瞬	いっしゅん	einen Moment	一瞬で終わりました。 – Es war in einem Moment vorbei.
+アパートを貸している	–	eine Wohnung vermieten	両親はアパートを貸しています。 – Meine Eltern vermieten Apartments.
+楽になる	らくになる	leichter werden	体が楽になりました。 – Mein Körper fühlt sich leichter an.
+申し込む	もうしこむ	sich anmelden	日本語のコースに申し込みました。 – Ich habe mich für den Japanischkurs angemeldet.
+お食い初め	おくいぞめ	Ritual 100 Tage nach Geburt	赤ちゃんのお食い初めをしました。 – Wir haben das 100-Tage-Ritual für das Baby gemacht.
+七五三	しちごさん	Kinderfest (3-5-7 Jahre)	七五三のお祝いをしました。 – Wir haben das Shichi-Go-San-Fest gefeiert.
+カシオペア座	かしおぺあざ	Sternbild Kassiopeia	夜にカシオペア座を見ました。 – Nachts habe ich das Sternbild Kassiopeia gesehen.
+星座	せいざ	Sternbild	この星座はとてもきれいです。 – Dieses Sternbild ist sehr schön.
+宮大工	みやだいく	Tempel- und Schreinhandwerker	宮大工は神社を建てます。 – Ein Miyadaiku baut Schreine.
+専攻	せんこう	Hauptfach im Studium	私の専攻は日本語です。 – Mein Hauptfach ist Japanisch.
+編入	へんにゅう	Quereinstieg / Hochschulwechsel	大学に編入しました。 – Ich habe die Universität gewechselt.
+区役所	くやくしょ	Bezirksamt	区役所に行きました。 – Ich bin zum Bezirksamt gegangen.
+市役所	しやくしょ	Rathaus / Stadtamt	市役所で手続きをしました。 – Ich habe im Rathaus Formalitäten erledigt.
+選択肢	せんたくし	Auswahlmöglichkeit	選択肢がたくさんあります。 – Es gibt viele Auswahlmöglichkeiten.
+借りる	かりる	ausleihen	図書館で本を借りました。 – Ich habe ein Buch in der Bibliothek ausgeliehen.
+返す	かえす	zurückgeben	本を図書館に返しました。 – Ich habe das Buch in die Bibliothek zurückgebracht.
+破く	やぶく	zerreißen	紙を破きました。 – Ich habe das Papier zerrissen.
+矢印	やじるし	Pfeilzeichen	矢印の方向に進みました。 – Ich bin in Richtung des Pfeils gegangen.
+ビアホール	–	Bierhalle	友達とビアホールに行きました。 – Ich bin mit Freunden in eine Bierhalle gegangen.
+もったいない	–	schade / Verschwendung	食べ物を捨てるのはもったいないです。 – Essen wegzuwerfen ist schade.
+実用的	じつようてき	praktisch, nützlich	このカバンはとても実用的です。 – Diese Tasche ist sehr praktisch.
+ハンカチ	–	Taschentuch	ハンカチをポケットに入れました。 – Ich habe ein Taschentuch in die Tasche gesteckt.
+贈り物	おくりもの	Geschenk	友達に贈り物をしました。 – Ich habe meinem Freund ein Geschenk gemacht.
+いただいた	–	höflich: bekommen	先生から本をいただきました。 – Ich habe von der Lehrerin ein Buch bekommen.
+ほとんどの場合	–	in den meisten Fällen	ほとんどの場合、電車で行きます。 – In den meisten Fällen fahre ich mit dem Zug.
+これほど	–	so sehr, so viel	これほどきれいな景色は初めてです。 – So eine schöne Landschaft habe ich zum ersten Mal gesehen.
+やはり	–	wie erwartet, doch	やはり彼は来ませんでした。 – Wie erwartet ist er nicht gekommen.
+筆者	ひっしゃ	Verfasser, Autor	筆者の意見が書かれています。 – Die Meinung des Autors ist geschrieben.
+お年寄り	おとしより	ältere Menschen	お年寄りに席をゆずりました。 – Ich habe älteren Menschen den Sitzplatz angeboten.
+お土産	おみやげ	Mitbringsel	日本からお土産を買いました。 – Ich habe ein Mitbringsel aus Japan gekauft.
+伝言	でんごん	Nachricht ausrichten	伝言をお願いしました。 – Ich habe gebeten, eine Nachricht zu überbringen.
+お詫び	おわび	Entschuldigung (formell)	お詫びのメールを送りました。 – Ich habe eine Entschuldigungs-Mail geschickt.
+電源	でんげん	Stromquelle, Netzschalter	電源を入れてください。 – Bitte schalten Sie den Strom ein.
+健康志向	けんこうしこう	gesundheitsbewusst	最近は健康志向の人が増えています。 – In letzter Zeit gibt es mehr gesundheitsbewusste Menschen.
+先端	せんたん	Spitze, modernster Stand	先端技術を使っています。 – Wir benutzen modernste Technologie.
+黒っぽい	くろっぽい	schwarzlich, dunkel wirkend	空が黒っぽいです。 – Der Himmel wirkt dunkel.
+明後日	あさって	übermorgen	明後日、友だちに会います。 – Übermorgen treffe ich einen Freund.
+お子さん	おこさん	(höflich) Kind	あの方のお子さんは元気です。 – Das Kind dieser Person ist gesund.
+値段	ねだん	Preis	この店の値段は安いです。 – Die Preise in diesem Laden sind günstig.
+遅刻	ちこく	zu spät kommen	今日は寝坊して遅刻しました。 – Ich habe verschlafen und mich verspätet.
+朝に弱い	あさによわい	morgens schlecht klarkommen	私は朝に弱いです。 – Ich komme morgens schlecht in die Gänge.
+推薦状	すいせんじょう	Empfehlungsschreiben	先生に推薦状を書いてもらいました。 – Der Lehrer hat mir ein Empfehlungsschreiben geschrieben.
+大和	やまと	alter Name für Japan	大和は日本の古い名前です。 – „Yamato“ ist ein alter Name für Japan.
+～に止まりますか	とまりますか	hält an (Zug/Bus)	この電車は東京に止まりますか？ – Hält dieser Zug in Tokyo?
+この字	このじ	dieses Schriftzeichen	この字は何と読みますか？ – Wie liest man dieses Zeichen?
+教えていただけませんか	–	könnten Sie mir bitte beibringen?	よろしければ教えていただけませんか？ – Wenn es ok ist, könnten Sie es mir erklären?
+お読みになる	–	(尊敬語) lesen	先生はそれをお読みになりますか？ – Können Sie das lesen, Sensei?
+どうもありがとうございました	–	Vielen Dank	どうもありがとうございました。 – Vielen Dank.
+大聖堂	だいせいどう	Kathedrale	フランクフルトの大聖堂を見ました。 – Ich habe die Kathedrale in Frankfurt gesehen.
+犯罪率	はんざいりつ	Kriminalitätsrate	この町は犯罪率が低いです。 – In dieser Stadt ist die Kriminalitätsrate niedrig.
+スリ	–	Taschendieb	駅でスリに気をつけてください。 – Pass im Bahnhof vor Taschendieben auf.
+押入れ	おしいれ	Wandschrank	布団を押入れに入れました。 – Ich habe die Futons in den Wandschrank gelegt.
+忙しかった	いそがしかった	war beschäftigt	昨日はとても忙しかったです。 – Gestern war ich sehr beschäftigt.
+蒸し暑い	むしあつい	schwül-heiß	今日は蒸し暑いです。 – Heute ist es schwül heiß.
+長ネギ	ながねぎ	Lauchzwiebel	長ネギを切りました。 – Ich habe Lauch geschnitten.
+生姜	しょうが	Ingwer	生姜を入れました。 – Ich habe Ingwer hinzugefügt.
+唐辛子	とうがらし	Chili	唐辛子はとても辛いです。 – Chili ist sehr scharf.
+誘われた	さそわれた	eingeladen worden	ボードゲーム会に誘われました。 – Ich wurde zu einem Brettspiel-Treffen eingeladen.
+鼻がツーンとする	–	es brennt in der Nase	わさびで鼻がツーンとしました。 – Vom Wasabi hat meine Nase gebrannt.
+ザーザー	–	stark (Regen)	雨がザーザー降っています。 – Der Regen prasselt stark.
+しとしと	–	leise, sanft (Regen)	雨がしとしと降っています。 – Der Regen fällt leise.
+ぽつぽつ	–	tröpfelnd	雨がぽつぽつ降り始めました。 – Es hat angefangen zu tröpfeln.
+ハウルの動く城	–	„Das wandelnde Schloss“	ハウルの動く城を見ました。 – Ich habe „Das wandelnde Schloss“ gesehen.
+千と千尋の神隠し	–	Chihiros Reise ins Zauberland	千と千尋の神隠しが好きです。 – Ich mag „Chihiros Reise ins Zauberland“.
+猫の恩返し	ねこのおんがえし	Die Rückkehr der Katze	猫の恩返しを見ました。 – Ich habe „Die Rückkehr der Katze“ gesehen.
+宮崎駿	みやざきはやお	Hayao Miyazaki	宮崎駿の映画が好きです。 – Ich mag die Filme von Hayao Miyazaki.
+名探偵コナン	めいたんていコナン	Detektiv Conan	名探偵コナンをよく見ます。 – Ich schaue oft Detektiv Conan.
+食べ放題	たべほうだい	All-you-can-eat	食べ放題に行きました。 – Ich war bei einem All-you-can-eat.
+ザル	–	Sieb	ザルで麺を洗いました。 – Ich habe die Nudeln im Sieb gewaschen.
+切り分ける	きりわける	aufteilen, zerschneiden	ケーキを切り分けました。 – Ich habe den Kuchen aufgeteilt.
+かじりつく	–	mit großen Bissen essen	りんごにかじりつきました。 – Ich habe in den Apfel gebissen.
+かじる	–	knabbern, beißen	パンをかじりました。 – Ich habe vom Brot abgebissen.
+桃	もも	Pfirsich	桃を食べました。 – Ich habe einen Pfirsich gegessen.
+旬の味覚	しゅんのみかく	saisonale Köstlichkeiten	春は旬の味覚が多いです。 – Im Frühling gibt es viele saisonale Spezialitäten.
+制限	せいげん	Begrenzung	30分制限があります。 – Es gibt eine 30-Minuten-Begrenzung.
+オーケストラ	–	Orchester	オーケストラの演奏を聞きました。 – Ich habe ein Orchester spielen hören.
+魔女の宅急便	まじょのたっきゅうびん	Kikis kleiner Lieferservice	魔女の宅急便を見ました。 – Ich habe „Kikis kleiner Lieferservice“ gesehen.
+演奏	えんそう	musikalisch spielen	ピアノを演奏しました。 – Ich habe Klavier gespielt.
+一昨日	おととい	vorgestern	一昨日、映画を見ました。 – Vorgestern habe ich einen Film gesehen.
+宮古島	みやこじま	Insel Miyako	宮古島に行ってみたいです。 – Ich möchte nach Miyakojima reisen.
+給食	きゅうしょく	Schulessen	学校で給食を食べました。 – Ich habe Schulessen gegessen.
+頬張る	ほおばる	den Mund voll nehmen	パンを頬張りました。 – Ich habe Brot mit vollem Mund gegessen.
+小中学校	しょうちゅうがっこう	Grund- und Mittelschule	小中学校に通っていました。 – Ich ging auf eine Grund- und Mittelschule.
+～はず	–	sollte eigentlich	今日は雨が降るはずです。 – Eigentlich sollte es heute regnen.
+～べき	–	sollte tun	もっと勉強すべきです。 – Ich sollte mehr lernen.
+罰金	ばっきん	Geldstrafe	罰金を払いました。 – Ich habe eine Geldstrafe bezahlt.
+虫歯	むしば	Karies	虫歯が痛いです。 – Mein Karies tut weh.
+奥歯	おくば	Backenzahn	奥歯が痛いです。 – Mein Backenzahn tut weh.
+追加	ついか	Hinzufügung	料金が追加されました。 – Der Preis wurde ergänzt.
+カルシウム	–	Calcium	牛乳でカルシウムをとります。 – Ich nehme Calcium durch Milch auf.
+理に適う	りにかなう	logisch, sinnvoll	その意見は理に適っています。 – Diese Meinung ist logisch.
+事件	じけん	vorsätzliches Verbrechen	事件が起きました。 – Ein Verbrechen ist passiert.
+事故	じこ	Unfall	交通事故がありました。 – Es gab einen Verkehrsunfall.
+災害	さいがい	Naturkatastrophe	地震の災害がありました。 – Es gab eine Erdbebenkatastrophe.
+消防士	しょうぼうし	Feuerwehrmann	消防士が来ました。 – Ein Feuerwehrmann kam.
+火傷	やけど	Verbrennung	手に火傷をしました。 – Ich habe mir die Hand verbrannt.
+充電	じゅうでん	aufladen	スマホを充電しました。 – Ich habe mein Handy geladen.
+伝統	でんとう	Tradition	日本の伝統を学びました。 – Ich habe japanische Traditionen gelernt.
+出火	しゅっか	Ausbruch eines Feuers	建物から出火しました。 – Aus dem Gebäude brach ein Feuer aus.
+半年間	はんとしかん	ein halbes Jahr lang	半年間日本に住みました。 – Ich habe ein halbes Jahr in Japan gelebt.
+発生	はっせい	Entstehen	問題が発生しました。 – Ein Problem ist entstanden.
+夏場	なつば	im Hochsommer	夏場はとても暑いです。 – Im Hochsommer ist es sehr heiß.
+煙	けむり	Rauch	部屋に煙が出ました。 – Im Zimmer kam Rauch auf.
+傾向	けいこう	Tendenz	最近は早く寝る傾向があります。 – In letzter Zeit gibt es die Tendenz, früh zu schlafen.
+～気味	–	etwas dazu neigend	最近、忘れ気味です。 – In letzter Zeit vergesse ich oft Dinge.
+今後	こんご	in Zukunft	今後の計画を考えます。 – Ich denke über zukünftige Pläne nach.
+残暑	ざんしょ	Spätsommerhitze	今年も残暑が厳しいです。 – Auch dieses Jahr ist die Spätsommerhitze stark.
+バンガロー	–	kleine Ferienhütte	バンガローに泊まりました。 – Ich habe in einer Hütte übernachtet.
+キャンピングカー	きゃんぴんぐかー	Wohnmobil	週末にキャンピングカーで旅行します。 – Am Wochenende reisen wir mit dem Wohnmobil.
+２か月前	にかげつまえ	vor zwei Monaten	２か月前に引っ越しました。 – Ich bin vor zwei Monaten umgezogen.
+対戦	たいせん	Spiel gegeneinander	ドイツとフランスが対戦しました。 – Deutschland und Frankreich spielten gegeneinander.
+右手	みぎて	rechte Hand	右手を上げてください。 – Bitte heben Sie die rechte Hand.
+充分	じゅうぶん	ausreichend	睡眠を充分とりました。 – Ich habe ausreichend geschlafen.
+充実	じゅうじつ	erfüllend, erfüllt	充実した一日でした。 – Es war ein erfüllter Tag.
+新潟駅	にいがたえき	Bahnhof Niigata	新潟駅で降りました。 – Ich bin am Bahnhof Niigata ausgestiegen.
+換気扇	かんきせん	Lüftungsventilator	換気扇を回しました。 – Ich habe den Ventilator eingeschaltet.
+火柱	ひばしら	Feuersäule	大きな火柱が上がりました。 – Eine große Feuersäule stieg auf.
+満室	まんしつ	ausgebucht, voll	オクトーバーフェストのためホテルは満室です。 – Wegen des Oktoberfests ist das Hotel ausgebucht.
+劇場版	げきじょうばん	Kinoversion	このアニメは劇場版になりました。 – Dieser Anime wurde als Kinofilm veröffentlicht.
+興行収入	こうぎょうしゅうにゅう	Kinoeinnahmen	その映画は興行収入が高いです。 – Der Film hat hohe Einnahmen erzielt.
+歴代	れきだい	in der Geschichte, bisher	歴代最高の記録です。 – Es ist der beste Rekord aller Zeiten.
+主人公	しゅじんこう	Hauptfigur	主人公はとても強いです。 – Die Hauptfigur ist sehr stark.
+戦う	たたかう	kämpfen	彼は敵と戦いました。 – Er kämpfte gegen den Feind.
+争う	あらそう	streiten, kämpfen	二人は意見を争いました。 – Die beiden stritten über ihre Meinung.
+描く	えがく	zeichnen, darstellen	空の絵を描きました。 – Ich habe ein Bild vom Himmel gezeichnet.
+及ぶ	およぶ	erreichen, sich erstrecken	影響は全国に及びました。 – Die Auswirkungen erreichten das ganze Land.
+迫力	はくりょく	Wucht, Kraft	この映画は迫力があります。 – Dieser Film hat starke Wirkung.
+戦闘	せんとう	Kampf	激しい戦闘がありました。 – Es gab heftige Kämpfe.
+配給	はいきゅう	Verleih, Verteilung	映画は全国に配給されました。 – Der Film wurde landesweit verteilt.
+上映	じょうえい	Vorführung	この映画は来週上映されます。 – Dieser Film wird nächste Woche gezeigt.
+上回る	うわまわる	übertreffen, übersteigen	売上は予想を上回りました。 – Die Verkäufe übertrafen die Erwartungen.
+あっという間	–	im Handumdrehen	あっという間にごはんを食べてしまいました。 – Ich habe das Essen im Handumdrehen gegessen.
+順次	じゅんじ	nach und nach	商品は順次発送されます。 – Die Produkte werden nach und nach verschickt.
+要因	よういん	Ursache	成功の要因を調べます。 – Ich untersuche die Ursache des Erfolgs.
+前作	ぜんさく	vorheriges Werk	前作より面白いです。 – Es ist interessanter als das vorherige Werk.
+知名度	ちめいど	Bekanntheitsgrad	この店は知名度が高いです。 – Dieser Laden hat einen hohen Bekanntheitsgrad.
+格段	かくだん	deutlich, erheblich	今年は格段に良くなりました。 – Dieses Jahr wurde es deutlich besser.
+常に	つねに	immer, ständig	常に努力しています。 – Ich bemühe mich ständig.
+分析	ぶんせき	Analyse	データを分析しました。 – Ich habe die Daten analysiert.
+丁寧	ていねい	sorgfältig, höflich	丁寧に説明しました。 – Ich habe es sorgfältig erklärt.
+共感	きょうかん	Mitgefühl, Zustimmung	その話に共感しました。 – Ich konnte mich in die Geschichte hineinversetzen.
+共同	きょうどう	gemeinsam	共同で作りました。 – Wir haben es gemeinsam gemacht.
+同情	どうじょう	Mitleid	彼に同情しました。 – Ich hatte Mitleid mit ihm.
+見方	みかた	Sichtweise	見方が変わりました。 – Meine Sichtweise hat sich geändert.
+一過性	いっかせい	vorübergehend	その人気は一過性でした。 – Diese Popularität war nur vorübergehend.
+書道	しょどう	Kalligrafie	書道を習っています。 – Ich lerne Kalligrafie.
+健康	けんこう	Gesundheit	健康が一番大切です。 – Gesundheit ist am wichtigsten.
+都市	とし	Stadt	大きな都市に住んでいます。 – Ich lebe in einer großen Stadt.
+初日	しょにち	erster Tag	公開初日に見に行きました。 – Ich bin am ersten Tag der Veröffentlichung hingegangen.
+大勢	おおぜい	viele Menschen	大勢の人が集まりました。 – Viele Menschen versammelten sich.
+訪れる	おとずれる	besuchen	京都を訪れました。 – Ich habe Kyoto besucht.
+王子	おうじ	Prinz	王子が登場しました。 – Ein Prinz erschien.
+国内外	こくないがい	im In- und Ausland	国内外で有名です。 – Es ist im In- und Ausland bekannt.
+醸造	じょうぞう	Brauen	ビールを醸造しています。 – Bier wird gebraut.
+蛇口	じゃぐち	Wasserhahn	蛇口をひねりました。 – Ich habe den Wasserhahn aufgedreht.
+開幕	かいまく	Eröffnung	イベントが開幕しました。 – Die Veranstaltung wurde eröffnet.
+宣言	せんげん	Erklärung, Ankündigung	新しい方針を宣言しました。 – Eine neue Politik wurde verkündet.
+地元	じもと	Heimatregion	地元の店に行きました。 – Ich ging in einen Laden meiner Region.
+上機嫌	じょうきげん	gute Laune	今日は上機嫌です。 – Heute bin ich gut gelaunt.
+年々	ねんねん	von Jahr zu Jahr	観光客は年々増えています。 – Touristen nehmen von Jahr zu Jahr zu.
+本場	ほんば	Ursprungsort	本場の味を食べました。 – Ich habe den Originalgeschmack probiert.
+聞けば	きけば	wenn man hört	聞けば、有名な店だそうです。 – Wenn man hört, soll es ein berühmter Laden sein.
+光景	こうけい	Anblick	美しい光景でした。 – Es war ein schöner Anblick.
+集結	しゅうけつ	sich versammeln	ファンが集結しました。 – Fans versammelten sich.
+発祥	はっしょう	Ursprung	この祭りは京都発祥です。 – Dieses Fest hat seinen Ursprung in Kyoto.
+最大	さいだい	maximal, größt	最大のイベントです。 – Es ist das größte Event.
+開催	かいさい	veranstalten	東京で開催されました。 – Es wurde in Tokio veranstaltet.
+都内	とない	innerhalb Tokios	都内で働いています。 – Ich arbeite innerhalb Tokios.
+現在	げんざい	derzeit	現在準備中です。 – Derzeit bereiten wir es vor.
+行われている	おこなわれている	wird durchgeführt	会議が行われています。 – Die Besprechung findet statt.
+確認	かくにん	Bestätigung, Kontrolle	予約を確認しました。 – Ich habe die Reservierung geprüft.
+唯一	ゆいいつ	der einzige	彼は唯一の友達です。 – Er ist mein einziger Freund.
+公認	こうにん	offiziell anerkannt	その資格は公認されています。 – Diese Qualifikation ist offiziell anerkannt.
+濡れている	ぬれている	nass sein	シャワーを浴びたので髪が濡れています。 – Ich habe geduscht, deshalb sind meine Haare nass.
+麻由	まゆ	Vorname (Mayu)	麻由さんに会いました。 – Ich habe Mayu getroffen.
+結衣	ゆい	Vorname (Yui)	結衣さんはやさしいです。 – Yui ist freundlich.
+由衣	ゆい	Vorname (Yui)	由衣さんと話しました。 – Ich habe mit Yui gesprochen.
+優衣	ゆい	Vorname (Yui)	優衣さんは日本人です。 – Yui ist Japanerin.
+流行っている	はやっている	im Trend sein	この歌は流行っています。 – Dieses Lied ist im Trend.
+流行	りゅうこう	Trend, Mode	その店は流行です。 – Der Laden ist im Trend.
+流石	さすが	wie erwartet, beeindruckend	流石ですね。 – Wie erwartet.
+流れる	ながれる	fließen	川の水が流れています。 – Das Flusswasser fließt.
+流す	ながす	abspülen, fließen lassen	皿を水で流しました。 – Ich habe den Teller mit Wasser abgespült.
+人気がある	–	beliebt sein	この店は人気があります。 – Dieser Laden ist beliebt.
+のりせんべい	–	Algen-Reisknacker	のりせんべいを食べました。 – Ich habe Nori-Reisknacker gegessen.
+のりもち	–	Nori-Reiskuchen	のりもちが好きです。 – Ich mag Nori-Mochi.
+味付けのり	あじつけのり	gewürzte Nori-Algen	味付けのりを食べました。 – Ich habe gewürzte Nori-Algen gegessen.
+思い浮かべる	おもいうかべる	sich vorstellen, ins Gedächtnis rufen	クリスマスといえばサンタクロースを思い浮かべます。 – Wenn man an Weihnachten denkt, stellt man sich den Weihnachtsmann vor.
+思い出す	おもいだす	sich erinnern	子どものころを思い出しました。 – Ich habe mich an meine Kindheit erinnert.
+思いつく	おもいつく	eine Idee haben	方法を思いつきました。 – Ich hatte eine Idee.
+収入	しゅうにゅう	Einkommen	収入が増えました。 – Mein Einkommen ist gestiegen.
+源泉徴収	げんせんちょうしゅう	Lohnsteuerabzug	源泉徴収があります。 – Es gibt einen Lohnsteuerabzug.
+油揚げ	あぶらあげ	frittierter Tofu	油揚げを食べました。 – Ich habe frittierten Tofu gegessen.
+アジフライ	–	frittierter Fisch	アジフライが好きです。 – Ich mag frittierten Fisch.
+脂	あぶら	Fett	脂が多いです。 – Es ist sehr fettig.
+茶碗蒸し	ちゃわんむし	gedämpftes Eigericht	茶碗蒸しを食べました。 – Ich habe Chawanmushi gegessen.
+珍しい	めずらしい	selten	この魚は珍しいです。 – Dieser Fisch ist selten.
+修理	しゅうり	Reparatur	ヘッドホンを修理に出しました。 – Ich habe die Kopfhörer zur Reparatur gegeben.
+直す	なおす	reparieren	洗濯機を直しました。 – Ich habe die Waschmaschine repariert.
+徒歩	とほ	zu Fuß	徒歩10分のところです。 – Es ist 10 Minuten zu Fuß entfernt.
+恋しい	こいしい	vermissen	日本のカラオケが恋しいです。 – Ich vermisse japanisches Karaoke.
+懐かしい	なつかしい	nostalgisch, vertraut	その曲は懐かしいです。 – Dieses Lied ist nostalgisch.
+住所	じゅうしょ	Adresse	住所を書きました。 – Ich habe meine Adresse geschrieben.
+世代	せだい	Generation	若い世代です。 – Es ist eine junge Generation.
+時間の無駄	じかんのむだ	Zeitverschwendung	それは時間の無駄です。 – Das ist Zeitverschwendung.
+哲学者	てつがくしゃ	Philosoph	彼は哲学者です。 – Er ist Philosoph.
+明治維新	めいじいしん	Meiji-Restauration	明治維新を勉強しました。 – Ich habe die Meiji-Restauration gelernt.
+賛成	さんせい	Zustimmung	その意見に賛成です。 – Ich stimme dieser Meinung zu.
+最低賃金	さいていちんぎん	Mindestlohn	最低賃金が上がりました。 – Der Mindestlohn wurde erhöht.
+人件費	じんけんひ	Personalkosten	人件費が高いです。 – Die Personalkosten sind hoch.
+上越新幹線	じょうえつしんかんせん	Joetsu-Hochgeschwindigkeitszuglinie	上越新幹線に乗りました。 – Ich bin mit der Joetsu-Shinkansen-Linie gefahren.
+６日	むいか	der sechste Tag	６日に会議があります。 – Am sechsten ist eine Besprechung.
+SF映画	–	Science-Fiction-Film	SF映画を見ました。 – Ich habe einen Science-Fiction-Film gesehen.
+両手がふさがれた	–	beide Hände voll haben	両手がふさがれていました。 – Ich hatte beide Hände voll.
+悠々と	ゆうゆうと	ruhig, ohne Mühe	彼は悠々と歩いていました。 – Er ging ganz ruhig und ohne Mühe.
+顔認証	かおにんしょう	Gesichtserkennung	顔認証でドアを開けました。 – Ich habe die Tür mit Gesichtserkennung geöffnet.
+事前に	じぜんに	im Voraus	事前に予約しました。 – Ich habe im Voraus reserviert.
+ひも付ける	–	verknüpfen	データをアカウントにひも付けました。 – Ich habe die Daten mit dem Konto verknüpft.
+既存	きぞん	bereits vorhanden	既存のシステムを使います。 – Wir benutzen ein bereits vorhandenes System.
+登場	とうじょう	erster Auftritt	新しいキャラクターが登場しました。 – Eine neue Figur ist aufgetaucht.
+あっさり	–	leicht, schlicht	あっさりした塩ラーメンが好きです。 – Ich mag leichten Salzramen.
+こってり	–	fettig, kräftig	こってりしたラーメンを食べました。 – Ich habe kräftigen, fettigen Ramen gegessen.
+行われる	おこなわれる	stattfinden, durchgeführt werden	会議が行われました。 – Die Besprechung wurde durchgeführt.
+実用化	じつようか	praktisch nutzbar machen	この技術は実用化されました。 – Diese Technik wurde praktisch nutzbar gemacht.
+目指す	めざす	anstreben	画家を目指しています。 – Ich strebe an, Maler zu werden.
+指	ゆび	Finger	指を切りました。 – Ich habe mir den Finger geschnitten.
+眼差し	まなざし	Blick	彼は尊敬の眼差しで見ていました。 – Er schaute mit einem respektvollen Blick.
+畑	はたけ	Feld, Acker	畑で野菜を育てています。 – Ich baue Gemüse auf dem Feld an.
+出没	しゅつぼつ	plötzlich auftauchen	クマが出没しています。 – Ein Bär taucht in der Gegend auf.
+悠然と	ゆうぜんと	ruhig und würdevoll	ライオンが悠然と歩きました。 – Der Löwe ging ruhig und würdevoll.
+ハエ	–	Fliege	ハエが飛んでいます。 – Eine Fliege fliegt.
+水分	すいぶん	Flüssigkeit	水分をとってください。 – Bitte nehmen Sie Flüssigkeit zu sich.
+襲う	おそう	angreifen	クマが人を襲いました。 – Ein Bär griff einen Menschen an.
+防犯カメラ	ぼうはんカメラ	Überwachungskamera	防犯カメラが設置されています。 – Eine Überwachungskamera ist installiert.
+門限	もんげん	Ausgangssperre (Uhrzeit)	子どものころ門限は７時でした。 – Als Kind war meine Ausgangszeit 7 Uhr.
+過去最多	かこさいた	höchster Wert bisher	今年は過去最多です。 – Dieses Jahr ist der höchste Wert bisher.
+今年度	こんねんど	dieses Geschäftsjahr	今年度の計画を立てました。 – Ich habe den Plan für dieses Geschäftsjahr gemacht.
+格上げ	かくあげ	Hochstufung	評価が格上げされました。 – Die Bewertung wurde hochgestuft.
+農林水産省	のうりんすいさんしょう	Landwirtschaftsministerium	農林水産省が発表しました。 – Das Landwirtschaftsministerium gab es bekannt.
+国土交通省	こくどこうつうしょう	Verkehrs- und Bauministerium	国土交通省が対応にあたりました。 – Das Ministerium hat die Maßnahmen übernommen.
+設ける	もうける	einrichten, festlegen	新しいルールを設けました。 – Wir haben eine neue Regel eingeführt.
+投げる	なげる	werfen	ボールを投げました。 – Ich habe den Ball geworfen.
+対応にあたる	–	die Verantwortung für Maßnahmen übernehmen	警察が対応にあたりました。 – Die Polizei übernahm die Maßnahmen.
+深刻	しんこく	ernst, schwerwiegend	問題は深刻です。 – Das Problem ist ernst.
+捕獲	ほかく	einfangen	クマを捕獲しました。 – Der Bär wurde eingefangen.
+保護	ほご	schützen	動物を保護しました。 – Die Tiere wurden geschützt.
+自衛隊	じえいたい	Selbstverteidigungsstreitkräfte	自衛隊が出動しました。 – Die Selbstverteidigungsstreitkräfte wurden eingesetzt.
+新町	しんまち	neuer Stadtteil	新町に住んでいます。 – Ich wohne im Stadtteil Shinmachi.
+方言	ほうげん	Dialekt	この地方は方言があります。 – Diese Region hat einen Dialekt.
+表現	ひょうげん	Ausdruck	面白い表現を使いました。 – Ich habe einen interessanten Ausdruck benutzt.
+招待される	しょうたいされる	eingeladen werden	パーティーに招待されました。 – Ich wurde zu einer Party eingeladen.
+誘う	さそう	einladen, auffordern	友だちを映画に誘いました。 – Ich habe einen Freund ins Kino eingeladen.
+包む	つつむ	einwickeln	プレゼントを紙で包みました。 – Ich habe das Geschenk in Papier eingewickelt.
+縁起物	えんぎもの	Glücksbringer	縁起物を買いました。 – Ich habe einen Glücksbringer gekauft.
+作業	さぎょう	Arbeit, Tätigkeit	その作業は大変です。 – Diese Arbeit ist anstrengend.
+名所	めいしょ	Sehenswürdigkeit	京都は名所が多いです。 – Kyoto hat viele Sehenswürdigkeiten.
+発祥地	はっしょうち	Ursprungsort	ミュンヘンはオクトーバーフェストの発祥地として知られています。 – München ist als Ursprungsort des Oktoberfests bekannt.
+塩漬け	しおづけ	Einsalzen	魚を塩漬けにしました。 – Ich habe Fisch eingesalzen.
+天日干し	てんぴぼし	in der Sonne trocknen	洗濯物を天日干ししました。 – Ich habe die Wäsche in der Sonne getrocknet.
+参拝者	さんぱいしゃ	Tempel-/Schreinbesucher	参拝者がたくさん来ました。 – Viele Besucher kamen zum Schrein.
+白湯	さゆ	warmes Wasser	朝に白湯を飲みます。 – Ich trinke morgens warmes Wasser.
+過ごせる	すごせる	verbringen können	楽しい時間を過ごせました。 – Ich konnte eine schöne Zeit verbringen.
+無病息災	むびょうそくさい	gesund und ohne Krankheiten	無病息災を祈りました。 – Ich habe für Gesundheit gebetet.
+授与品	じゅよひん	geweihter Gegenstand	授与品をいただきました。 – Ich habe einen geweihten Gegenstand erhalten.
+包装	ほうそう	Verpackung	きれいな包装でした。 – Es war eine schöne Verpackung.
+袋	ふくろ	Tüte, Beutel	袋に入れました。 – Ich habe es in eine Tüte gelegt.
+線路	せんろ	Bahngleis	線路の近くに住んでいます。 – Ich wohne in der Nähe der Gleise.
+鍋	なべ	Topf, Eintopfgericht	冬は鍋を食べます。 – Im Winter esse ich Nabe.
+火鍋	ひなべ	scharfer chinesischer Feuertopf	火鍋を食べました。 – Ich habe Feuertopf gegessen.
+現場	げんば	Einsatzort	警察が現場に来ました。 – Die Polizei kam zum Einsatzort.
+敷地	しきち	Grundstück	この敷地は広いです。 – Dieses Grundstück ist groß.
+時刻	じこく	Uhrzeit	出発の時刻を確認しました。 – Ich habe die Abfahrtszeit überprüft.
+現れる	あらわれる	erscheinen, auftauchen	熊が突然現れました。 – Ein Bär erschien plötzlich.
+日中	にっちゅう	tagsüber	日中は暖かいです。 – Tagsüber ist es warm.
+脇	わき	direkt neben	脇に立っていました。 – Ich stand direkt daneben.
+国有林	こくゆうりん	Staatswald	国有林に入りました。 – Ich bin in einen Staatswald gegangen.
+朝方	あさがた	frühe Morgenstunden	朝方は寒かったです。 – Am frühen Morgen war es kalt.
+本格的	ほんかくてき	ernsthaft, authentisch	本格的なインドカレーを食べました。 – Ich habe authentisches indisches Curry gegessen.
+防弾チョッキ	ぼうだんチョッキ	kugelsichere Weste	防弾チョッキを着ました。 – Ich trug eine kugelsichere Weste.
+装備	そうび	Ausrüstung	新しい装備を準備しました。 – Ich habe neue Ausrüstung vorbereitet.
+運搬	うんぱん	transportieren	荷物を運搬しました。 – Ich habe Gepäck transportiert.
+設置	せっち	installieren, aufstellen	カメラを設置しました。 – Ich habe eine Kamera installiert.
+訓練	くんれん	Training	毎日訓練しています。 – Ich trainiere jeden Tag.
+市町村	しちょうそん	Gemeinden und Städte	市町村の役所に行きました。 – Ich ging zum Gemeindebüro.
+拡大	かくだい	Ausweitung, Vergrößerung	被害が拡大しました。 – Der Schaden hat sich ausgeweitet.
+歩道	ほどう	Gehweg	歩道を歩いています。 – Ich gehe auf dem Gehweg.
+駆け抜ける	かけぬける	hindurchrennen	子どもが公園を駆け抜けました。 – Ein Kind rannte durch den Park.
+軽々	かるがる	mühelos	彼は軽々と箱を持ち上げました。 – Er hob die Kiste mühelos hoch.
+登り	のぼり	Aufstieg	山の登りは大変です。 – Der Aufstieg auf den Berg ist anstrengend.
+撮影	さつえい	fotografieren, filmen	映画の撮影をしています。 – Sie filmen einen Film.
+影響	えいきょう	Einfluss	天気が交通に影響しました。 – Das Wetter beeinflusste den Verkehr.
+目撃	もくげき	Augenzeugenbericht	事故を目撃しました。 – Ich habe den Unfall beobachtet.
+相次ぐ	あいつぐ	gehäuft auftreten	事故が相次いでいます。 – Unfälle passieren gehäuft.
+定年退職	ていねんたいしょく	Ruhestand (wegen Altersgrenze)	定年退職した先生に会いました。 – Ich habe einen Lehrer getroffen, der in den Ruhestand gegangen ist.
+退職	たいしょく	in Rente gehen, kündigen	父は去年退職しました。 – Mein Vater ist letztes Jahr in Rente gegangen.
+差し上げる	さしあげる	(bescheiden) geben	先生にプレゼントを差し上げました。 – Ich habe dem Lehrer ein Geschenk gegeben.
+豆大福	まめだいふく	Reiskuchen mit Bohnenfüllung	豆大福を食べました。 – Ich habe Mame-Daifuku gegessen.
+いちご大福	–	Erdbeer-Daifuku	いちご大福が好きです。 – Ich mag Erdbeer-Daifuku.
+薩摩	さつま	alter Name für Kagoshima	薩摩は昔の鹿児島の名前です。 – Satsuma ist der alte Name von Kagoshima.
+北野天満宮	きたのてんまんぐう	Kitano-Tenmangū-Schrein	北野天満宮に行きました。 – Ich bin zum Kitano-Tenmangū-Schrein gegangen.
+象徴	しょうちょう	Symbol	鳩は平和の象徴です。 – Die Taube ist ein Symbol des Friedens.
+～として知られている	–	bekannt sein als	ベルリンはクラブが多いとして知られています。 – Berlin ist als Stadt mit vielen Clubs bekannt.
+交替	abwechselnd / Rotation	選手たちは交替で練習しています。Die Spieler trainieren im Wechsel.	
+せかせか歩く	せかせかあるく	hektisch/geschäftig gehen	彼は時間に追われてせかせか歩いていた。 – Er ging hektisch, weil er unter Zeitdruck stand.
+てくてく歩く	てくてくあるく	gemächlich/kleine Schritte machend gehen	子どもがてくてく歩いて公園に向かった。 – Das Kind ging mit kleinen Schritten zum Park.
+スタスタ歩く	すたすたあるく	zügig, flott gehen	彼女は急いでスタスタ歩いて行った。 – Sie ging flott weiter, weil sie es eilig hatte.
+ついつい	ついつい	wie automatisch; ohne sich zurückzuhalten	甘いものを見るとついつい食べてしまう。 – Wenn ich Süßes sehe, esse ich es automatisch.
+懐中電灯	かいちゅうでんとう	Taschenlampe	夜道を歩くために懐中電灯を持っていった。 – Ich nahm eine Taschenlampe mit, um im Dunkeln zu gehen.
+立ち往生	たちおうじょう	feststecken, nicht weiterkönnen	車が雪にはまり、立ち往生してしまった。 – Das Auto steckte im Schnee fest und konnte nicht weiter.
+往生	おうじょう	sterben (ursprüngliche Bedeutung)	昔の物語には往生の場面がよく描かれている。 – In alten Geschichten werden oft Szenen vom Sterben beschrieben.
+日本海	にほんかい	Japanisches Meer	日本海は冬に荒れやすい。 – Das Japanische Meer ist im Winter oft stürmisch.
+太平洋	たいへいよう	Pazifik	太平洋は世界で最も大きい海だ。 – Der Pazifik ist der größte Ozean der Welt.
+備え	そなえ	Vorbereitung	災害に備えが必要だ。 – Man braucht Vorbereitung auf Naturkatastrophen.
+冬型の気圧配置	ふゆがたのきあつはいち	wintertypische Wetterlage	冬型の気圧配置で北風が強く吹いている。 – Durch die wintertypische Wetterlage weht ein starker Nordwind.
+真冬	まふゆ	tiefster Winter	真冬は気温が氷点下になることが多い。 – Im tiefsten Winter fallen die Temperaturen oft unter Null.
+真冬並み	まふゆなみ	so kalt wie im tiefsten Winter	今朝は真冬並みの寒さだった。 – Heute Morgen war es so kalt wie im tiefsten Winter.
+見込み	みこみ	Aussicht, Erwartung, voraussichtliche Entwicklung	明日は晴れる見込みだ。 – Morgen wird es voraussichtlich sonnig.
+暴風雪	ぼうふうせつ	Schneesturm	暴風雪のため外出を控えてください。 – Bitte bleiben Sie wegen des Schneesturms zu Hause.
+上空	じょうくう	Luftraum; Höhe über dem Boden	上空の気流が強くなっている。 – Die Luftströmung in der Höhe wird stärker.
+しだいに		allmählich; nach und nach	雨はしだいに弱くなってきた。 – Der Regen wurde nach und nach schwächer.
+つい	つい	unwillkürlich; aus Versehen	つい電車で乗り過ごしてしまった。 – Ich bin ohne Absicht in der Bahn zu weit gefahren.
+うっかり	うっかり	aus Versehen; unachtsam	うっかり掃除機でAirPodsを吸ってしまった。 – Ich habe aus Versehen die AirPods mit dem Staubsauger eingesaugt.
+すっかり	すっかり	völlig; komplett	街の雰囲気がすっかり変わった。 – Die Atmosphäre der Stadt hat sich völlig verändert.
+のんびり	のんびり	entspannt; gemütlich	天気が良い日はのんびり過ごしたい。 – An warmen, schönen Tagen möchte ich entspannt Zeit verbringen.
+いらいら	いらいら	gereizt; genervt	渋滞のときはいつもいらいらする。 – Im Stau werde ich immer genervt.
+どきどき	どきどき	nervös; Herzklopfen haben	プレゼンの前はどきどきする。 – Vor Präsentationen bekomme ich Herzklopfen.
+がっかり	がっかり	enttäuscht	試験に落ちてがっかりした。 – Ich war enttäuscht, weil ich die Prüfung nicht bestanden habe.
+そわそわ	そわそわ	unruhig; nervös, weil man auf etwas wartet	面接が近くてそわそわしている。 – Ich bin unruhig, weil das Vorstellungsgespräch bald ist.
+乗り過ごす	のりすごす	eine Station verpassen	昨日、眠くて駅を乗り過ごした。 – Gestern war ich müde und habe meine Station verpasst.
+鼻声	はなごえ	näselnde Stimme	風邪で鼻声になっています。 – Wegen einer Erkältung habe ich eine näselnde Stimme.
+旅行	りょこう	Reise	夏に家族と旅行します。 – Im Sommer reise ich mit meiner Familie.
+修学旅行	しゅうがくりょこう	Klassenfahrt	来月、修学旅行で京都へ行きます。 – Nächsten Monat fahren wir auf Klassenfahrt nach Kyōto.
+合宿	がっしゅく	Trainings-/Lernlager	試験前に合宿で勉強しました。 – Vor der Prüfung habe ich in einem Lernlager gelernt.
+追いつく	おいつく	einholen, aufholen	彼はやっとクラスに追いつきました。 – Er hat endlich zur Klasse aufgeschlossen.
+復習する	ふくしゅうする	wiederholen	毎晩、日本語を復習します。 – Jeden Abend wiederhole ich Japanisch.
+朝晩と昼の気温差が激しい	きおんさ／はげしい	Der Temperaturunterschied ist stark	この町は朝晩と昼の気温差が激しいです。 – In dieser Stadt ist der Temperaturunterschied zwischen Morgen/Abend und Mittag stark.
+激しい雨	はげしいあめ	starker Regen	夜に激しい雨が降りました。 – In der Nacht fiel starker Regen.
+激しい地震・激しい揺れ	はげしいじしん／ゆれ	starkes Erdbeben, starkes Beben	激しい地震で建物が揺れました。 – Durch ein starkes Erdbeben bebten die Gebäude.
+耐震	たいしん	Erdbebensicherheit	このビルは耐震設計です。 – Dieses Gebäude ist erdbebensicher gebaut.
+阪神・淡路大震災	はんしん・あわじだいしんさい	Hanshin-Awaji-Erdbeben	阪神・淡路大震災は1995年に起きました。 – Das Hanshin-Awaji-Erdbeben ereignete sich 1995.
+手数料	てすうりょう	Gebühr	振り込みに手数料がかかります。 – Für die Überweisung fällt eine Gebühr an.
+茨	いばら	Dornengestrüpp	茨の道を歩きました。 – Ich ging einen dornigen Weg entlang.
+とげ	とげ	Dorn, Stachel	指にとげが刺さりました。 – Ein Dorn steckte in meinem Finger.
+避難訓練	ひなんくんれん	Evakuierungsübung	学校で避難訓練をしました。 – In der Schule haben wir eine Evakuierungsübung gemacht.
+ぜ	ぜ	ausdrucksstarke Satzpartikel (männlich)	今日は暑いぜ。 – Heute ist es heiß, sag ich dir.
+成分	せいぶん	Bestandteil, Inhaltsstoff	この温泉の成分は体に良いです。 – Die Inhaltsstoffe dieser heißen Quelle sind gut für den Körper.
+火山	かざん	Vulkan	日本には火山が多いです。 – In Japan gibt es viele Vulkane.
+火山性温泉	かざんせいおんせん	vulkanische heiße Quelle	火山性温泉は成分が豊富です。 – Vulkanische Thermalquellen sind reich an Inhaltsstoffen.
+性質	せいしつ	Eigenschaft, Beschaffenheit	この金属は強い性質を持っています。 – Dieses Metall hat starke Eigenschaften.
+地下	ちか	Untergrund, unterirdisch	駅は地下にあります。 – Der Bahnhof liegt unterirdisch.
+非火山性温泉	ひかざんせいおんせん	nicht-vulkanische heiße Quelle	この地域には非火山性温泉があります。 – In dieser Gegend gibt es nicht-vulkanische Thermalquellen.
+非	ひ	nicht-, un- (Negationspräfix)	非常口はここです。 – Der Notausgang ist hier.
+白川村	しらかわむら	Dorf Shirakawa	白川村は冬の景色がとてもきれいです。 – Shirakawa ist im Winter sehr schön.
+合掌造り	がっしょうづくり	Gasshō-Bauweise	合掌造りの家は雪に強いです。 – Häuser im Gasshō-Stil sind schneefest.
+家	いえ	Haus	その家は山の中にあります。 – Dieses Haus liegt in den Bergen.
+急斜面	きゅうしゃめん	steiler Hang	この山道は急斜面が多いです。 – Dieser Bergweg hat viele steile Hänge.
+急ぐ	いそぐ	sich beeilen	電車に間に合うために急ぎます。 – Ich beeile mich, um den Zug zu erreichen.
+ライトアップ	らいとあっぷ	Beleuchtung (Illumination)	夜に城がライトアップされます。 – Nachts wird die Burg beleuchtet.
+毎週日曜日	まいしゅうにちようび	jeden Sonntag	毎週日曜日に散歩します。 – Ich gehe jeden Sonntag spazieren.
+水道	すいどう	Wasserleitung	この町の水道は安全です。 – Die Wasserleitung dieser Stadt ist sicher.
+水	みず	Wasser	冷たい水を飲みます。 – Ich trinke kaltes Wasser.
+飲む	のむ	trinken	レストランでお茶を飲みます。 – Im Restaurant trinke ich Tee.
+出雲大社	いずもたいしゃ	Izumo-Schrein	出雲大社はとても有名な神社です。 – Der Izumo-Schrein ist ein sehr berühmter Schrein.
+太い	ふとい	dick, breit	太いしめ縄があります。 – Es gibt ein dickes Shimenawa-Seil.
+しめ縄	しめなわ	Shintō-Seil	神社に大きなしめ縄があります。 – Am Schrein gibt es ein großes Shimenawa-Seil.
+有名	ゆうめい	berühmt	この場所は有名です。 – Dieser Ort ist berühmt.
+鳥取砂丘	とっとりさきゅう	Tottori-Sanddünen	鳥取砂丘で写真を撮りました。 – Ich habe an den Tottori-Sanddünen Fotos gemacht.
+厨房	ちゅうぼう	Küche (Großküche)	旅館の厨房で料理を作っています。 – In der Küche des Ryokan wird gekocht.
+二酸化炭素	にさんかたんそ	Kohlendioxid	温泉には二酸化炭素が多く含まれています。 – Die heiße Quelle enthält viel Kohlendioxid.
+熱海	あたみ	Atami	熱海は温泉で有名な町です。 – Atami ist eine für Onsen berühmte Stadt.
+薄い	うすい	dünn, schwach, verdünnt	この温泉のお湯は少し薄いです。 – Das Wasser dieser heißen Quelle ist etwas verdünnt.
+濃い	こい	dick, stark, konzentriert	成分が濃い温泉は人気があります。 – Heiße Quellen mit starker Konzentration sind beliebt.
+療養	りょうよう	Kur, medizinische Behandlung	温泉で療養する人が多いです。 – Viele Menschen machen eine Kur in heißen Quellen.
+ドロドロ	どろどろ	dickflüssig, schlammig	この温泉はお湯がドロドロしています。 – Das Wasser dieser heißen Quelle ist dickflüssig.
+サラサラ	さらさら	glatt, fließend, nicht klebrig	この温泉はお湯がサラサラしています。 – Das Wasser dieser heißen Quelle ist glatt und leicht.
+公正取引委員会	こうせいとりひきいいんかい	Fair-Trade-Kommission	公正取引委員会が調査を行いました。 – Die Fair-Trade-Kommission hat eine Untersuchung durchgeführt.
+全員	ぜんいん	alle (Personen)	全員で温泉に入りました。 – Alle sind zusammen ins Onsen gegangen.
+ワールドカップ	わーるどかっぷ	Weltmeisterschaft	ワールドカップをテレビで見ます。 – Ich schaue die Weltmeisterschaft im Fernsehen.
+一億	いちおく	hundert Millionen	この町には一億円の予算があります。 – Diese Stadt hat ein Budget von hundert Millionen Yen.

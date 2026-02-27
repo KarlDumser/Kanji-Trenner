@@ -1,0 +1,718 @@
+見	み	sehen, schauen	見かける	flüchtig sehen, erblicken
+始	はじ	beginnen, anfangen	始まる	anfangen, beginnen
+緊	きん	dringend, angespannt	緊急	Dringlichkeit, Eiligkeit
+急	きゅう	plötzlich, eilig	緊急	Dringlichkeit, Eiligkeit
+洪	こう	Flut, Hochwasser	洪水	Hochwasser, Überschwemmung, Flut
+水	ずい	Wasser	洪水	Hochwasser, Überschwemmung, Flut
+褒	ほ	loben	褒める	loben
+快	かい	angenehm, angenehm fühlen	快適	angenehm, erfreulich
+適	てき	geeignet, passend	快適	angenehm, erfreulich
+畳	たたみ	Tatami, Strohmatte	畳	Tatami
+流	はや	Fluss, Strom	流行る	populär sein, Mode werden, in Mode sein
+行	や	gehen, sich bewegen, durchführen	流行る	populär sein, Mode werden, in Mode sein
+時	じ	Zeit, Stunde	時給	Stundenlohn
+給	きゅう	geben, Lohn	時給	Stundenlohn
+宗	しゅう	Religion, Sekte	宗教	Religion, Glaube
+教	きょう	lehren, unterrichten	宗教	Religion, Glaube
+涼	すず	kühl, frisch	涼しい	kühl, frisch, erfrischend
+速	そく	schnell, Geschwindigkeit	時速	Geschwindigkeit (pro Stunde)
+約	やく	ca., ungefähr, etwa	約	ungefähr, etwa, rund, circa
+付	つ	befestigen, anhängen	くっ付く	anhängen, anhaften, kleben an
+怪	け	ungewöhnlich, seltsam	怪我	sich verletzen
+我	が	ich, selbst	怪我	sich verletzen
+北	ほく	Norden	北陸新幹線	Hokuriku-Shinkansen
+陸	りく	Land, Festland	北陸新幹線	Hokuriku-Shinkansen
+新	しん	neu	北陸新幹線	Hokuriku-Shinkansen
+幹	かん	Stamm, Haupt-	北陸新幹線	Hokuriku-Shinkansen
+線	せん	Linie, Leitung	北陸新幹線	Hokuriku-Shinkansen
+海	かい	Meer	海鮮	frische Meeresfrüchte
+鮮	せん	frisch	海鮮	frische Meeresfrüchte
+被	ひ	bedeckt sein, erleiden	被害	Schadennehmen, Erleiden eines Schadens
+害	がい	Schaden	被害	Schadennehmen, Erleiden eines Schadens
+前	ぜん	vor, früher	前期	die erste Jahreshälfte
+期	き	Periode, Zeitraum	前期	die erste Jahreshälfte
+後	こう	nach, später	後期	letztes Halbjahr, zweites Halbjahr, Wintersemester
+複	ふく	mehrfach, komplex	複雑	kompliziert, komplex
+雑	ざつ	verschieden, gemischt	複雑	kompliziert, komplex
+抽	ちゅう	herausziehen, abstrakt	抽象的	abstrakt
+象	しょう	Erscheinung, Bild	抽象的	abstrakt
+的	てき	abstrakt	抽象的	abstrakt
+微	ほほ	fein, gering	微笑む	lächeln
+笑	え	lachen, lächeln	微笑む	lächeln
+同	どう	gleich, gemeinsam	同窓会	Mitschülerverein (Schule), Klassentreffen
+窓	そう	Fenster	同窓会	Mitschülerverein (Schule), Klassentreffen
+会	かい	Treffen, Gesellschaft	同窓会	Mitschülerverein (Schule), Klassentreffen
+階	かい	Stufe, Rang	階級	Rang, soziale Schicht
+級	きゅう	Stufe, Klasse	階級	Rang, soziale Schicht
+義	ぎ	Pflicht, Gerechtigkeit	義務教育	Pflichtausbildung, Schulpflicht
+務	む	Aufgabe, Pflicht	義務教育	Pflichtausbildung, Schulpflicht
+育	いく	aufziehen, erziehen	義務教育	Pflichtausbildung, Schulpflicht
+喘	ぜん	keuchen, schwer atmen	喘息	Asthma
+息	そく	Atem, Pause	喘息	Asthma
+花	か	Blume	花粉症	Heuschnupfen
+粉	ふん	Pulver, Mehl	花粉症	Heuschnupfen
+症	しょう	Krankheit, Symptom	花粉症	Heuschnupfen
+芝	しば	Rasen	芝	Rasen
+一	いっ	eins	一軒家	einsam gelegenes Haus
+軒	けん	Haus, Zählwort für Häuser	一軒家	einsam gelegenes Haus
+家	や	Haus, Familie	一軒家	einsam gelegenes Haus
+木	もく	Baum, Holz	木造	hölzern
+造	ぞう	herstellen, bauen	木造	hölzern
+頑	がん	stur, hartnäckig	頑丈	solide
+丈	じょう	Länge, Maß, Belastbarkeit	頑丈	solide
+体	たい	Körper	体育の日	Tag des Sportes (am zweiten Montag im Oktober)
+日	ひ	Tag, Sonne	体育の日	Tag des Sportes (am zweiten Montag im Oktober)
+連	れん	reihen, verbinden, hintereinander	３連休	drei aufeinander folgende Feiertage
+休	きゅう	ruhen, Pause machen	３連休	drei aufeinander folgende Feiertage
+混	こん	mischen, vermischt	混雑	überfüllt sein, drängen, Rummel
+植	しょく	pflanzen	植物園	botanischer Garten
+物	ぶつ	Ding, Sache	植物園	botanischer Garten
+園	えん	Garten, Park	植物園	botanischer Garten
+衆	しゅう	Menge, Volk	衆議院	Unterhaus (des japan. Parlaments)
+議	ぎ	Beratung, diskutieren	衆議院	Unterhaus (des japan. Parlaments)
+院	いん	Institut, Gebäude	衆議院	Unterhaus (des japan. Parlaments)
+参	さん	teilnehmen, besuchen	参議院	(japanisches) Oberhaus
+乾	かん	trocken	乾燥	Trockenheit
+燥	そう	trocken, austrocknen	乾燥	Trockenheit
+寒	かん	kalt	寒天	Winterhimmel
+天	てん	Himmel	寒天	Winterhimmel
+接	せつ	verbinden, Kontakt haben	接続	verbinden, Verbindung
+続	ぞく	fortsetzen, weitergehen	接続	verbinden, Verbindung
+継	けい	fortführen, erben	継続	fortdauern, dauern, fortsetzen, fortführen
+兎	と	Kaninch(en), Hase	兎に角	jedenfalls, auf alle Fälle, auf jeden Fall
+角	かく	Winkel, Horn, Ecke	兎に角	jedenfalls, auf alle Fälle, auf jeden Fall
+交	こう	wechseln, sich kreuzen	交代	Ablösung, Schichtwechsel, Auswechslung (oft: Personen ersetzen sich)
+代	たい	Ersatz, Generation, Zeitalter	交代	Ablösung, Schichtwechsel, Auswechslung (oft: Personen ersetzen sich)
+相	そう	Partner, gegenseitig, Aspekt	相当	passend, angemessen, geeignet, beträchtlich, ziemlich
+当	とう	entsprechen, treffen, passend sein	相当	passend, angemessen, geeignet, beträchtlich, ziemlich
+刈	か	mähen, schneiden	芝刈り	Rasenmähen
+仰	ぎょう	aufschauen, verehren	びっくり仰天	sich heftig erschrecken, sehr erstaunt werden
+鬼	おに	Dämon, Oni	鬼退治	Dämonenausrottung, Teufelsvertreibung
+退	たい	zurücktreten, sich zurückziehen	鬼退治	Dämonenausrottung, Teufelsvertreibung
+治	じ	heilen, regieren	鬼退治	Dämonenausrottung, Teufelsvertreibung
+乱	らん	Unordnung, Chaos	乱暴	Gewalttätigkeit, grob
+暴	ぼう	gewalttätig, wild	乱暴	Gewalttätigkeit, grob
+仕	し	dienen, tun	仕方がない	nicht zu ändern, unvermeidbar
+方	かた	Richtung, Art und Weise	仕方がない	nicht zu ändern, unvermeidbar
+溶	と	schmelzen, lösen	溶ける	schmelzen, sich lösen, sich auflösen
+平	へい	eben, flach, friedlich	平方	Quadrat(-meter)
+館	かん	Halle, Gebäude	体育館	Turnhalle, Fitnessstudio
+厳	きび	streng, ernst	厳しい	streng, hart
+定	てい	festlegen, bestimmen	定期券	Zeitfahrkarte, Monatskarte, Saisonkarte, Dauerkarte
+券	けん	Gutschein, Ticket	定期券	Zeitfahrkarte, Monatskarte, Saisonkarte, Dauerkarte
+注	ちゅう	gießen, eingießen, hinweisen	注射	eine Spritze geben, Impfung
+射	しゃ	schießen	注射	eine Spritze geben, Impfung
+捕	ほ	fangen	捕手	Catcher, Fänger (Baseball term)
+手	しゅ	Hand	捕手	Catcher, Fänger (Baseball term)
+蝙	へん	Fledermaus	蝙蝠	Fledermaus
+蝠	ぷく	Fledermaus	蝙蝠	Fledermaus
+祝	しゅく	feiern, beglückwünschen	祝福	Glück wünschen
+福	ふく	Glück, Segen	祝福	Glück wünschen
+間	ま	Zwischenraum, Zeitspanne	あっという間に	im Nu, im Handumdrehen, in einem kurzen Augenblick
+大	おお	groß	大騒ぎ	großer Lärm, großer Tumult
+騒	さわ	Lärm, Aufruhr	大騒ぎ	großer Lärm, großer Tumult
+草	くさ	Gras, Pflanze	草むら	dichtes Grasfeld, Busch, Gebüsch
+年	とし	Jahr	年老いる	alt werden, altern
+老	お	alt, altern	年老いる	alt werden, altern
+湿	しつ	feucht	湿度	Luftfeuchtigkeit
+度	ど	Grad, Maß	湿度	Luftfeuchtigkeit
+銭	せん	Münze, Geld	銭湯	öffentliches Badehaus
+湯	とう	heißes Wasser, Bad	銭湯	öffentliches Badehaus
+十	じゅう	zehn	十二単	traditionelle Hofrobe
+二	に	zwei	十二単	traditionelle Hofrobe
+単	ひとえ	einfach, einzeln	十二単	traditionelle Hofrobe
+握	にぎ	greifen, halten	握り寿司	Nigiri-Sushi
+寿	ず	Langlebigkeit, Glückwunsch	握り寿司	Nigiri-Sushi
+司	し	verwalten, Amt	握り寿司	Nigiri-Sushi
+美	び	schön	美容院	Friseursalon (für Frauen)
+容	よう	Inhalt, Gestalt	美容院	Friseursalon (für Frauen)
+理	り	Logik, Prinzip	理容室	Herrenfriseur
+室	しつ	Raum, Zimmer	理容室	Herrenfriseur
+洗	せん	waschen	洗髪	Haarewaschen
+髪	ぱつ	Haar	洗髪	Haarewaschen
+列	れつ	Reihe	列に並ぶ	in einer Reihe anstehen
+並	なら	sich anreihen, nebeneinander	列に並ぶ	in einer Reihe anstehen
+砂	さ	Sand	砂糖がいっぱいついている	mit viel Zucker bedeckt
+糖	とう	Zucker	砂糖がいっぱいついている	mit viel Zucker bedeckt
+髭	ひげ	Bart	髭	Bart
+作	さく	machen, herstellen	作物	Erntepflanzen / Feldfrüchte
+実	みの	Frucht, Ergebnis	実り	Ernte, Ertrag
+延	えん	verlängern, hinausziehen	延々と	endlos, sehr lange
+集	あつ	sammeln, versammeln	集める	sammeln
+様	よう	Art, Weise	様子がない	kein Anzeichen, dass etwas passiert
+子	す	Kind	様子がない	kein Anzeichen, dass etwas passiert
+必	ひっ	unbedingt, notwendig	必死	verzweifelt, mit aller Kraft, extrem beschäftigt
+死	し	sterben, Tod	必死	verzweifelt, mit aller Kraft, extrem beschäftigt
+余	よ	Rest, Überschuss	余裕	Luft / Spielraum (Zeit, Geld, Gefühl)
+裕	ゆう	reichlich, Spielraum	余裕	Luft / Spielraum (Zeit, Geld, Gefühl)
+盗	ぬす	stehlen	盗まれる	bestohlen werden
+亡	な	sterben, verlieren	亡くなる	sterben (höflich)
+番	ばん	Nummer, Sendung	ドキュメンタリー番組	Dokumentarsendung
+組	ぐみ	Gruppe, zusammenstellen	ドキュメンタリー番組	Dokumentarsendung
+冷	ひや	kalt	冷奴	kalter Tofu
+奴	やっこ	Diener, Kerl	冷奴	kalter Tofu
+紫	むらさき	lila, violett	紫キャベツ	Rotkohl
+言	い	sagen, sprechen	～ように言われた	angewiesen werden, etwas zu tun
+中	ちゅう	Mitte, innen	中止にする	absagen, einstellen
+止	し	anhalten, stoppen	中止にする	absagen, einstellen
+奥	おく	Inneres, hinterer Teil	奥さま	Ehefrau (höflich)
+存	ぞん	existieren, wissen (demütig)	ご存じですか	Wissen Sie?/Kennen Sie? (höflich)
+右	う	rechts	右車線	rechte Fahrspur
+車	しゃ	Auto, Fahrzeug	右車線	rechte Fahrspur
+拝	はい	verehren (demütig)	拝見した	angesehen (sehr höflich)
+覧	らん	ansehen, betrachten	ご覧になる	ansehen (höflich)
+来	こ	kommen	来られる	kommen können / kommen (höflich)
+雨	あめ	Regen	大雨	starker Regen
+出	しゅっ	herausgehen, erscheinen	出勤	zur Arbeit gehen
+勤	きん	Arbeit, Dienst	出勤	zur Arbeit gehen
+志	し	Wille, Absicht	志望校	Wunschschule
+望	ぼう	Wunsch, Hoffnung	志望校	Wunschschule
+校	こう	Schule	志望校	Wunschschule
+無	む	nicht, ohne	無駄遣い	Geldverschwendung
+駄	だ	unnütz, wertlos	無駄遣い	Geldverschwendung
+遣	づか	verwenden, schicken	無駄遣い	Geldverschwendung
+面	めん	Gesicht, Oberfläche	面接	Bewerbungsgespräch
+印	いん	Zeichen, Abdruck	印象	Eindruck
+明	あ	hell, klar	明けましておめでとうございます	Frohes neues Jahr
+今	こ	jetzt	今年もよろしくお願いいたします	Bitte auch dieses Jahr gut mit mir umgehen
+願	ねが	wünschen, bitten	今年もよろしくお願いいたします	Bitte auch dieses Jahr gut mit mir umgehen
+私	わたし	ich	私は６人兄弟の末っ子です	Ich bin das jüngste von sechs Geschwistern
+人	にん	Mensch, Person	私は６人兄弟の末っ子です	Ich bin das jüngste von sechs Geschwistern
+兄	きょう	älterer Bruder	私は６人兄弟の末っ子です	Ich bin das jüngste von sechs Geschwistern
+弟	だい	jüngerer Bruder	私は６人兄弟の末っ子です	Ich bin das jüngste von sechs Geschwistern
+末	すえ	Ende, letzter	私は６人兄弟の末っ子です	Ich bin das jüngste von sechs Geschwistern
+晦	みそ	letzter Tag des Monats	大晦日	Silvester (31. Dezember)
+土	と	Erde, Boden	土地	Grundstück / Land
+地	ち	Boden, Gebiet	土地	Grundstück / Land
+茶	ちゃ	Tee	茶室	Teehaus / Teeraum
+初	はつ	Anfang, erstmalig	初日の出	erster Sonnenaufgang des Jahres
+真	ま	wahr, echt	真に受ける	etwas zu ernst nehmen
+受	う	empfangen, annehmen	真に受ける	etwas zu ernst nehmen
+元	がん	Ursprung, früher	元旦	Neujahrsmorgen (1. Januar)
+旦	たん	Morgen, Tagesanbruch	元旦	Neujahrsmorgen (1. Januar)
+煩	わずら	Belästigung, sich sorgen	わずらわされず Plain: 煩(わずら)わす	ohne gestört zu werden
+矛	む	Speer, Waffe	矛盾	Widerspruch
+盾	じゅん	Schild	矛盾	Widerspruch
+邪	じゃ	böse, störend	邪魔	Störung / im Weg sein
+魔	ま	Dämon, böser Geist	邪魔	Störung / im Weg sein
+入	にゅう	eintreten, hineingehen	入賞	Auszeichnung, Preis gewinnen
+賞	しょう	Preis, Belohnung	入賞	Auszeichnung, Preis gewinnen
+金	きん	Geld, Gold	入金	Geldeingang
+場	じょう	Ort, Platz	入場料	Eintrittsgebühr
+料	りょう	Gebühr, Material	入場料	Eintrittsgebühr
+奨	しょう	fördern, ermutigen	奨学金	Stipendium
+学	がく	lernen, Studium	奨学金	Stipendium
+偶	ぐう	Zufall, Paar	偶然	Zufall
+然	ぜん	so, natürlich	偶然	Zufall
+嫌	い	Abneigung, unangenehm	嫌な予感	ungutes Gefühl
+予	よ	voraus, im Voraus	嫌な予感	ungutes Gefühl
+感	かん	Gefühl, Empfindung	嫌な予感	ungutes Gefühl
+道	みち	Weg, Straße	道草を食う	einen Umweg machen / trödeln
+食	く	essen	道草を食う	einen Umweg machen / trödeln
+留	るす	bleiben, zurücklassen	留守番	auf das Haus aufpassen / daheim bleiben
+守	す	beschützen, bewachen	留守番	auf das Haus aufpassen / daheim bleiben
+散	ち	zerstreuen, auseinandergehen	散らかる	unordentlich werden
+僕	ぼく	ich (männlich, locker)	僕んち	mein Zuhause (kindliche/lockere Sprache)
+焼	や	brennen, backen	焼き立て	frisch gebacken
+立	た	stehen, entstehen	焼き立て	frisch gebacken
+化	ば	verwandeln, Veränderung	お化け屋敷	Geisterhaus
+屋	や	Geschäft, Gebäude	お化け屋敷	Geisterhaus
+敷	しき	ausbreiten, Gelände	お化け屋敷	Geisterhaus
+下	げ	unten, unter	下水道	Kanalisation
+避	ひ	meiden, vermeiden	避難	Evakuierung
+難	なん	schwierig, Unglück	避難	Evakuierung
+首	しゅ	Hals, Anführer	首相	Premierminister
+貸	か	verleihen	貸し切り	privat
+切	き	schneiden, abschneiden	貸し切り	privat
+撒	ま	verstreuen, säen	撒く	verstreuen / verteilen
+節	せつ	Abschnitt, Jahreszeit	節分	Setsubun-Fest
+分	ぶん	teilen, Minute	節分	Setsubun-Fest
+撲	ぼく	stoßen, ringen	相撲	Sumō
+横	よこ	seitlich, quer	横綱	Großmeister im Sumō
+綱	づな	Seil, Rang	横綱	Großmeister im Sumō
+春	しゅん	Frühling	立春	Frühlingsanfang
+雪	ゆき	Schnee	大雪	starker Schneefall
+積	せき	ansammeln, aufstapeln	積雪	Schneedecke
+気	き	Luft, Geist, Stimmung	寒気	Kaltluft
+警	けい	warnen, Alarm	警戒	Vorsicht, Alarmbereitschaft
+戒	かい	warnen, sich hüten	警戒	Vorsicht, Alarmbereitschaft
+着	ちゃく	anziehen, ankommen	着雪	Schneeanlagerung
+伴	ともな	begleiten	伴う	begleiten, mit sich bringen
+倒	とう	umfallen, umstürzen	倒木	umgestürzter Baum
+崩	なだれ	einstürzen, zerfallen	雪崩	Lawine
+半	はん	Hälfte	半年	ein halbes Jahr
+総	そう	gesamt, allgemein	総務省	Ministerium für Verwaltung und Kommunikation
+省	しょう	Ministerium, einsparen	総務省	Ministerium für Verwaltung und Kommunikation
+経	けい	durchlaufen, verwalten	経営	Geschäftsführung, Betrieb
+営	えい	betreiben, leiten	経営	Geschäftsführung, Betrieb
+反	はん	Gegen-, Gegenteil	反対する	widersprechen, dagegen sein
+対	たい	gegenüber, Paar	反対する	widersprechen, dagegen sein
+患	かん	leiden an, Krankheit	患者	Patient
+者	しゃ	Person	患者	Patient
+風	ふう	Wind	風しん	Röteln
+免	めん	befreien, vermeiden	免疫	Immunität / Abwehrkraft
+疫	えき	Epidemie, Krankheit	免疫	Immunität / Abwehrkraft
+移	うつ	wechseln, übertragen	移る	sich anstecken / übertragen werden
+生	せい	Leben, erzeugen	生産	Produktion / Herstellung
+産	さん	Produktion, Geburt	生産	Produktion / Herstellung
+妊	にん	Schwangerschaft	妊婦	schwangere Frau
+婦	ぷ	Frau, Ehefrau	妊婦	schwangere Frau
+工	こ	Arbeit, Handwerk	工事中	im Bau / in Bauarbeiten
+事	じ	Sache, Angelegenheit	工事中	im Bau / in Bauarbeiten
+救	きゅう	retten	救急車	Krankenwagen
+薬	やく	Medizin	薬局	Apotheke
+局	きょく	Behörde, Büro	薬局	Apotheke
+阪	はん	Hang, Hügel (Osaka-Bezug)	阪神	Hanshin (Region/Bezeichnung)
+神	しん	Gott, Gottheit	阪神	Hanshin (Region/Bezeichnung)
+淡	あわ	dünn, blass	淡路	Awaji (Insel/Region)
+路	じ	Straße, Weg	淡路	Awaji (Insel/Region)
+震	しん	beben, zittern	大震災	große Erdbebenkatastrophe
+災	さい	Unglück, Katastrophe	大震災	große Erdbebenkatastrophe
+塗	ぬ	streichen, bemalen	塗る	streichen / anmalen
+調	ちょう	untersuchen, abstimmen	体調	Gesundheitszustand
+色	いろ	Farbe	色が薄くなる	Farbe wird blass
+薄	うす	dünn, schwach	色が薄くなる	Farbe wird blass
+青	あお	blau	真っ青	tiefblau / ganz blau
+台	せりふ	Podest, Zähler für Maschinen	台詞	gesprochener Text / Dialog
+詞	せりふ	Wort, Ausdruck	台詞	gesprochener Text / Dialog
+居	い	sich aufhalten, sein	居眠りする	einnicken, kurz schlafen
+眠	ねむ	schlafen, schläfrig	居眠りする	einnicken, kurz schlafen
+意	い	Absicht, Bedeutung	注意される	ermahnt / gewarnt werden
+開	あ	öffnen	開けておく	offen lassen
+術	じゅつ	Kunst, Technik	美術	Kunst
+技	ぎ	Fertigkeit, Technik	技術	Technik
+博	はく	umfangreich, gelehrt	博物館	Museum
+席	せき	Sitz, Platz	席を外す	(kurz) den Platz verlassen
+外	はず	außen, außerhalb	席を外す	(kurz) den Platz verlassen
+確	たし	sicher, bestätigen	確かめる	überprüfen, sicherstellen
+待	ま	warten	お待ちしております	wir warten (höflich)
+能	のう	Fähigkeit	技能実習生	technischer Praktikant / Auszubildender (im Betrieb)
+習	しゅう	lernen, üben	技能実習生	technischer Praktikant / Auszubildender (im Betrieb)
+介	かい	vermitteln, dazwischenstehen	介護	Pflege
+護	ご	beschützen, pflegen	介護	Pflege
+建	けん	bauen, errichten	建設	Bauwesen
+設	せつ	einrichten, errichten	建設	Bauwesen
+宿	しゅく	Unterkunft, Herberge	宿泊	Unterkunft / Übernachtung
+泊	はく	übernachten	宿泊	Unterkunft / Übernachtung
+林	りん	Wald	林業	Forstwirtschaft
+業	ぎょう	Beruf, Gewerbe	林業	Forstwirtschaft
+幼	よう	Kind, jung	幼稚園	Kindergarten
+稚	ち	kindlich, unreif	幼稚園	Kindergarten
+保	ほ	schützen, bewahren	保育園	Kinderkrippe / Kinderbetreuung
+迎	むか	empfangen, begrüßen	迎える	etwas erleben / begrüßen / erreichen (Zeitpunkt)
+強	きょう	stark	強調	Betonung / Hervorhebung
+離	はな	trennen, sich entfernen	離れる	entfernt sein
+締	し	schließen, festziehen	ネクタイを締める	eine Krawatte binden
+関	かん	Bezug, Verbindung	経営に関して	bezüglich des Managements
+維	い	aufrechterhalten, bewahren	維持	beibehalten, erhalten
+持	じ	halten, besitzen	維持	beibehalten, erhalten
+恥	は	Scham, sich schämen	恥ずかしがり屋	schüchterner Mensch
+宅	たく	Haus, Wohnung	宅配ドライバー	Paketfahrer
+配	はい	verteilen, liefern	宅配ドライバー	Paketfahrer
+置	お	stellen, platzieren	置き配	Paket abstellen
+翌	よく	nächster (Tag)	翌日	der nächste Tag
+万	まん	zehntausend, alle	万が一	falls (schlimmer Fall)
+憩	けい	ausruhen, Pause	休憩する	eine Pause machen
+運	はこ	transportieren, Glück	運ばれた	wurde transportiert
+文	ぶん	Schrift, Text	文部科学省	Bildungsministerium
+部	ぶ	Abteilung, Teil	文部科学省	Bildungsministerium
+科	か	Fachgebiet, Abteilung	文部科学省	Bildungsministerium
+雷	かみなり	Donner, Blitz	雷	Donner / Blitz
+自	し	selbst	自然	Natur
+久	ひさ	lange Zeit	久石譲	Joe Hisaishi (Komponist)
+石	いし	Stein	久石譲	Joe Hisaishi (Komponist)
+譲	ゆず	überlassen, nachgeben	久石譲	Joe Hisaishi (Komponist)
+擬	ぎ	nachahmen, imitieren	擬音語	Lautmalereien (Geräuschwörter)
+音	おん	Ton, Geräusch	擬音語	Lautmalereien (Geräuschwörter)
+語	ご	Sprache, Wort	擬音語	Lautmalereien (Geräuschwörter)
+夜	よ	Nacht	夜中	mitten in der Nacht
+上	じょう	oben, auf	ホームページ上	auf der Webseite
+各	かく	jeder, jeweils	各国	verschiedene Länder
+国	こく	Land, Staat	各国	verschiedene Länder
+検	けん	untersuchen, prüfen	検討	Überlegung / prüfen
+討	とう	erörtern, beraten	検討	Überlegung / prüfen
+昭	しょう	hell, leuchtend	昭和の日	Shōwa-Tag (29. April)
+和	わ	Harmonie, Japan	昭和の日	Shōwa-Tag (29. April)
+憲	けん	Verfassung, Gesetz	憲法記念日	Verfassungstag
+法	ぽう	Gesetz, Methode	憲法記念日	Verfassungstag
+記	き	aufzeichnen, notieren	憲法記念日	Verfassungstag
+念	ねん	Gedanke, Gedenken	憲法記念日	Verfassungstag
+党	とう	Partei, Fraktion	党首	Parteivorsitzender
+機	き	Maschine, Gelegenheit	機関	Organisation, Behörde
+重	じゅう	schwer, wichtig	重大	schwerwiegend, ernst
+打	だ	schlagen, treffen	打撃	Schlag, Schaden
+撃	げき	angreifen, schlagen	打撃	Schlag, Schaden
+邦	ぽう	Land, Staat (klassisch)	連邦	Bundesstaat / Föderation
+翼	よく	Flügel	右翼過激派	rechtsextreme Gruppe
+過	か	übertreiben, passieren	右翼過激派	rechtsextreme Gruppe
+激	げき	heftig, intensiv	右翼過激派	rechtsextreme Gruppe
+派	は	Gruppe, Fraktion	右翼過激派	rechtsextreme Gruppe
+偽	ぎ	falsch, vortäuschen	偽装	Tarnung, Vortäuschung
+装	そう	ausstatten, verkleiden	偽装	Tarnung, Vortäuschung
+極	きょく	Extrem, äußerster Punkt	極右	extreme Rechte
+認	にん	anerkennen, erkennen	認定	Anerkennung, offizielle Feststellung
+懸	け	anhängen, besorgt sein	懸念	Sorge, Bedenken
+民	みん	Volk, Bürger	移民	Einwanderung; Einwanderer
+政	せい	Politik, Regierung	政策	Politik, Maßnahme
+策	さく	Plan, Maßnahme	政策	Politik, Maßnahme
+掲	かか	aushängen, hochhalten	掲げる	hochhalten, als Ziel verkünden
+支	し	unterstützen, Zweig	支持	Unterstützung
+深	ふか	tief	深まる	sich vertiefen
+不	ふ	nicht, un-	不満	Unzufriedenheit
+満	まん	voll, erfüllen	不満	Unzufriedenheit
+背	はい	Rücken, Hintergrund	背景	Hintergrund
+景	けい	Landschaft, Szenerie	背景	Hintergrund
+躍	やく	springen, sich entfalten	躍進	rasanter Aufstieg
+進	しん	voranschreiten, Fortschritt	躍進	rasanter Aufstieg
+活	かつ	aktiv, lebendig	活躍	aktive Rolle, Erfolg
+世	よ	Welt, Generation	世論調査	Meinungsumfrage
+論	ろん	Diskussion, Theorie	世論調査	Meinungsumfrage
+査	さ	untersuchen, prüfen	世論調査	Meinungsumfrage
+率	りつ	Rate, Verhältnis	支持率	Zustimmungsrate
+位	い	Rang, Platz	首位	erster Platz
+監	かん	überwachen, beaufsichtigen	監視	Überwachung, Beobachtung
+視	し	sehen, beobachten	監視	Überwachung, Beobachtung
+擁	よう	unterstützen, schützen	憲法擁護庁	Amt zum Schutz der Verfassung
+庁	ちょう	Behörde, Amt	憲法擁護庁	Amt zum Schutz der Verfassung
+否	ひ	verneinen, ablehnen	否定的	negativ eingestellt
+動	どう	Bewegung, handeln	言動	Worte und Taten
+基	もと	Basis, Grundlage	基づく	basieren auf
+秩	ちつ	Ordnung, Regelmäßigkeit	秩序	Ordnung
+序	じょ	Reihenfolge, Ordnung	秩序	Ordnung
+損	そこ	Verlust, Schaden	損ねる	beschädigen, verlieren
+構	こう	aufbauen, Struktur	構成	Aufbau, Zusammensetzung
+成	せい	werden, bilden	構成	Aufbau, Zusammensetzung
+御	おん	Ehrpräfix, ehrerbietig	御中	an (Firma/Abteilung)
+貨	か	Waren, Fracht	雑貨	Haushaltswaren / Alltagswaren
+取	とり	nehmen, holen	取り扱い	Umgang mit / Vertrieb von
+扱	つか	behandeln, handhaben	取り扱い	Umgang mit / Vertrieb von
+何	なに	was	何卒	(sehr höflich) „bitte sehr“
+卒	ぞ	abschließen, schließlich	何卒	(sehr höflich) „bitte sehr“
+敬	けい	Respekt, Ehrerbietung	敬具	freundliche Grußformel im Brief
+具	ぐ	Werkzeug, vollständig	敬具	freundliche Grußformel im Brief
+山	やま	Berg	山田商事 営業部 御中 お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。 ご確認のほど、何卒よろしくお願いいたします。 敬具	An die Firma Yamada – Verkaufsabteilung, vielen Dank für Ihre Unterstützung. Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt. Wir bitten um Ihre freundliche Prüfung. Mit freundlichen Grüßen
+田	だ	Reisfeld	山田商事 営業部 御中 お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。 ご確認のほど、何卒よろしくお願いいたします。 敬具	An die Firma Yamada – Verkaufsabteilung, vielen Dank für Ihre Unterstützung. Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt. Wir bitten um Ihre freundliche Prüfung. Mit freundlichen Grüßen
+商	しょう	Handel, Geschäft	山田商事 営業部 御中 お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。 ご確認のほど、何卒よろしくお願いいたします。 敬具	An die Firma Yamada – Verkaufsabteilung, vielen Dank für Ihre Unterstützung. Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt. Wir bitten um Ihre freundliche Prüfung. Mit freundlichen Grüßen
+話	わ	sprechen, Gespräch	山田商事 営業部 御中 お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。 ご確認のほど、何卒よろしくお願いいたします。 敬具	An die Firma Yamada – Verkaufsabteilung, vielen Dank für Ihre Unterstützung. Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt. Wir bitten um Ihre freundliche Prüfung. Mit freundlichen Grüßen
+資	し	Ressourcen, Kapital	山田商事 営業部 御中 お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。 ご確認のほど、何卒よろしくお願いいたします。 敬具	An die Firma Yamada – Verkaufsabteilung, vielen Dank für Ihre Unterstützung. Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt. Wir bitten um Ihre freundliche Prüfung. Mit freundlichen Grüßen
+送	そう	senden, schicken	山田商事 営業部 御中 お世話になっております。 アジア各国への雑貨の取り扱いについて、 資料をご送付いたしました。 ご確認のほど、何卒よろしくお願いいたします。 敬具	An die Firma Yamada – Verkaufsabteilung, vielen Dank für Ihre Unterstützung. Bezüglich des Vertriebs von Haushaltswaren nach Asien haben wir Unterlagen geschickt. Wir bitten um Ihre freundliche Prüfung. Mit freundlichen Grüßen
+心	こ	Herz, Gefühl	心地よい	angenehm
+母	はは	Mutter	母の日	Muttertag
+瓶	びん	Flasche, Vase	花瓶	Blumenvase
+裂	れつ	reißen, spalten	分裂	Spaltung
+通	つう	durchgehen, Verkehr	交通手段	Verkehrsmittel
+段	だん	Stufe, Abschnitt	交通手段	Verkehrsmittel
+範	はん	Norm, Modell	範囲	Bereich
+囲	い	umgeben, einschließen	範囲	Bereich
+閉	へい	schließen	閉店	Geschäftsschluss
+店	てん	Geschäft, Laden	閉店	Geschäftsschluss
+転	てん	sich drehen, wechseln	気分転換	Stimmungswechsel
+換	かん	tauschen, wechseln	気分転換	Stimmungswechsel
+攻	こう	angreifen	攻撃	Angriff
+制	せい	kontrollieren, System	強制送還	Abschiebung
+還	かん	zurückkehren, zurücksenden	強制送還	Abschiebung
+刑	けい	Strafe, Urteil	刑務所	Gefängnis
+所	しょ	Ort, Platz	刑務所	Gefängnis
+効	こう	Wirkung, Effekt	無効	ungültig
+呼	こ	rufen	呼吸	Atmung
+吸	きゅう	einatmen, saugen	呼吸	Atmung
+包	ほう	einhüllen, einpacken	包丁	Küchenmesser
+丁	ちょう	Block, Zähler (Werkzeuge)	包丁	Küchenmesser
+熱	ねっ	Hitze, heiß	熱湯	kochendes Wasser
+栄	えい	gedeihen, Ruhm	栄養	Nährstoffe
+養	よう	ernähren, pflegen	栄養	Nährstoffe
+案	あん	Plan, Vorschlag	案内	Information / Führung
+内	ない	innen, Inhalt	案内	Information / Führung
+瞬	しゅん	Augenblick	一瞬	einen Moment
+楽	らく	angenehm, Spaß	楽になる	leichter werden
+申	もう	sagen (bescheiden)	申し込む	sich anmelden
+込	こ	hineingehen, einschließen	申し込む	sich anmelden
+七	しち	sieben	七五三	Kinderfest (3-5-7 Jahre)
+五	ご	fünf	七五三	Kinderfest (3-5-7 Jahre)
+三	さん	drei	七五三	Kinderfest (3-5-7 Jahre)
+座	ざ	Sitz, Sternbild	カシオペア座	Sternbild Kassiopeia
+星	せい	Stern	星座	Sternbild
+宮	みや	Palast, Schrein	宮大工	Tempel- und Schreinhandwerker
+専	せん	spezialisieren, ausschließlich	専攻	Hauptfach im Studium
+編	へん	zusammenstellen, editieren	編入	Quereinstieg / Hochschulwechsel
+区	く	Bezirk, Gebiet	区役所	Bezirksamt
+役	やく	Dienst, Rolle	区役所	Bezirksamt
+市	し	Stadt, Markt	市役所	Rathaus / Stadtamt
+選	せん	auswählen	選択肢	Auswahlmöglichkeit
+択	たく	wählen, auswählen	選択肢	Auswahlmöglichkeit
+肢	し	Glied, Zweig	選択肢	Auswahlmöglichkeit
+借	か	leihen, borgen	借りる	ausleihen
+返	かえ	zurückgeben	返す	zurückgeben
+破	やぶ	zerbrechen, zerstören	破く	zerreißen
+矢	や	Pfeil	矢印	Pfeilzeichen
+用	よう	benutzen, Verwendung	実用的	praktisch, nützlich
+贈	おく	schenken, überreichen	贈り物	Geschenk
+合	あ	zusammenpassen, verbinden	ほとんどの場合	in den meisten Fällen
+筆	ひっ	Pinsel, schreiben	筆者	Verfasser, Autor
+寄	よ	sich nähern, senden	お年寄り	ältere Menschen
+伝	でん	übermitteln, überliefern	伝言	Nachricht ausrichten
+詫	わ	sich entschuldigen	お詫び	Entschuldigung (formell)
+電	でん	Elektrizität, Strom	電源	Stromquelle, Netzschalter
+源	げん	Quelle, Ursprung	電源	Stromquelle, Netzschalter
+健	けん	gesund, stark	健康志向	gesundheitsbewusst
+康	こう	Gesundheit, wohlauf	健康志向	gesundheitsbewusst
+向	こう	Richtung, sich wenden	健康志向	gesundheitsbewusst
+先	せん	voraus, Spitze	先端	Spitze, modernster Stand
+端	たん	Rand, Spitze	先端	Spitze, modernster Stand
+黒	くろ	schwarz	黒っぽい	schwarzlich, dunkel wirkend
+値	ね	Wert, Preis	値段	Preis
+遅	ち	spät, langsam	遅刻	zu spät kommen
+刻	こく	einschneiden, Zeitspanne	遅刻	zu spät kommen
+朝	あさ	Morgen	朝に弱い	morgens schlecht klarkommen
+弱	よわ	schwach	朝に弱い	morgens schlecht klarkommen
+推	すい	drücken, empfehlen	推薦状	Empfehlungsschreiben
+薦	せん	empfehlen, vorschlagen	推薦状	Empfehlungsschreiben
+状	じょう	Form, Zustand, Dokument	推薦状	Empfehlungsschreiben
+字	じ	Schriftzeichen, Buchstabe	この字	dieses Schriftzeichen
+読	よ	lesen	お読みになる	(尊敬語) lesen
+聖	せい	heilig	大聖堂	Kathedrale
+堂	どう	Halle, Gebäude	大聖堂	Kathedrale
+犯	はん	Verbrechen begehen	犯罪率	Kriminalitätsrate
+罪	ざい	Schuld, Verbrechen	犯罪率	Kriminalitätsrate
+押	お	drücken, schieben	押入れ	Wandschrank
+忙	いそが	beschäftigt, eilig	忙しかった	war beschäftigt
+蒸	む	dämpfen, schwül	蒸し暑い	schwül-heiß
+暑	あつ	heiß (Wetter)	蒸し暑い	schwül-heiß
+長	なが	lang, Anführer	長ネギ	Lauchzwiebel
+姜	しょうが	Ingwer	生姜	Ingwer
+唐	とう	Tang, China, fremd	唐辛子	Chili
+辛	がらし	scharf, bitter	唐辛子	Chili
+誘	さそ	einladen, verleiten	誘われた	eingeladen worden
+鼻	はな	Nase	鼻がツーンとする	es brennt in der Nase
+城	しろ	Burg, Schloss	ハウルの動く城	„Das wandelnde Schloss“
+千	せん	tausend	千と千尋の神隠し	Chihiros Reise ins Zauberland
+尋	ひろ	suchen, nachfragen	千と千尋の神隠し	Chihiros Reise ins Zauberland
+隠	かく	verbergen, verstecken	千と千尋の神隠し	Chihiros Reise ins Zauberland
+猫	ねこ	Katze	猫の恩返し	Die Rückkehr der Katze
+恩	おん	Gnade, Dankbarkeit	猫の恩返し	Die Rückkehr der Katze
+崎	ざき	Vorgebirge, Landspitze	宮崎駿	Hayao Miyazaki
+駿	はやお	ausgezeichnetes Pferd, talentiert	宮崎駿	Hayao Miyazaki
+名	めい	Name, berühmt	名探偵コナン	Detektiv Conan
+探	たん	suchen, erforschen	名探偵コナン	Detektiv Conan
+偵	てい	ermitteln, auskundschaften	名探偵コナン	Detektiv Conan
+放	ほう	freilassen, freigeben	食べ放題	All-you-can-eat
+題	だい	Thema, Titel	食べ放題	All-you-can-eat
+桃	もも	Pfirsich	桃	Pfirsich
+旬	しゅん	Saison, Höhepunkt	旬の味覚	saisonale Köstlichkeiten
+味	あじ	Geschmack	旬の味覚	saisonale Köstlichkeiten
+覚	かく	wahrnehmen, sich erinnern	旬の味覚	saisonale Köstlichkeiten
+限	げん	Grenze, begrenzen	制限	Begrenzung
+女	じょ	Frau	魔女の宅急便	Kikis kleiner Lieferservice
+便	びん	Bequemlichkeit, Post	魔女の宅急便	Kikis kleiner Lieferservice
+演	えん	aufführen, darstellen	演奏	musikalisch spielen
+奏	そう	spielen (Musik), vortragen	演奏	musikalisch spielen
+昨	おととい	gestern (Vergangenheit)	一昨日	vorgestern
+古	こ	alt	宮古島	Insel Miyako
+島	じま	Insel	宮古島	Insel Miyako
+頬	ほお	Wange	頬張る	den Mund voll nehmen
+張	ば	spannen, ausdehnen	頬張る	den Mund voll nehmen
+小	しょう	klein	小中学校	Grund- und Mittelschule
+罰	ばっ	Strafe	罰金	Geldstrafe
+虫	むし	Insekt, Wurm	虫歯	Karies
+歯	ば	Zahn	虫歯	Karies
+追	つい	verfolgen, hinzufügen	追加	Hinzufügung
+加	か	hinzufügen	追加	Hinzufügung
+件	けん	Angelegenheit, Fall	事件	vorsätzliches Verbrechen
+故	こ	Grund, Ursache	事故	Unfall
+消	しょう	löschen, verschwinden	消防士	Feuerwehrmann
+防	ぼう	verhindern, schützen	消防士	Feuerwehrmann
+士	し	Mann, Krieger	消防士	Feuerwehrmann
+火	や	Feuer	火傷	Verbrennung
+傷	けが	Wunde, Verletzung	火傷	Verbrennung
+充	じゅう	füllen, aufladen	充電	aufladen
+統	とう	vereinigen, regieren	伝統	Tradition
+発	はっ	abfeuern, entstehen	発生	Entstehen
+夏	なつ	Sommer	夏場	im Hochsommer
+煙	けむり	Rauch	煙	Rauch
+傾	けい	neigen, Tendenz	傾向	Tendenz
+残	ざん	übrig bleiben, verbleiben	残暑	Spätsommerhitze
+月	げつ	Mond, Monat	２か月前	vor zwei Monaten
+戦	せん	Krieg, kämpfen	対戦	Spiel gegeneinander
+潟	がた	Lagune, Küstengebiet	新潟駅	Bahnhof Niigata
+駅	えき	Bahnhof	新潟駅	Bahnhof Niigata
+扇	せん	Fächer	換気扇	Lüftungsventilator
+柱	ばしら	Säule, Pfeiler	火柱	Feuersäule
+劇	げき	Drama, Theater	劇場版	Kinoversion
+版	ばん	Ausgabe, Version	劇場版	Kinoversion
+興	こう	Interesse, Unterhaltung	興行収入	Kinoeinnahmen
+収	しゅう	einnehmen, ernten	興行収入	Kinoeinnahmen
+歴	れき	Geschichte, Verlauf	歴代	in der Geschichte, bisher
+主	しゅ	Haupt-, Herr	主人公	Hauptfigur
+公	こう	öffentlich, offiziell	主人公	Hauptfigur
+争	あらそ	streiten, kämpfen	争う	streiten, kämpfen
+描	えが	zeichnen, darstellen	描く	zeichnen, darstellen
+及	およ	erreichen, betreffen	及ぶ	erreichen, sich erstrecken
+迫	はく	nähern, drängen	迫力	Wucht, Kraft
+力	りょく	Kraft	迫力	Wucht, Kraft
+闘	とう	kampf, kämpfen	戦闘	Kampf
+映	えい	spiegeln, projizieren	上映	Vorführung
+回	まわ	umdrehen, Mal	上回る	übertreffen, übersteigen
+順	じゅん	Reihenfolge, Ordnung	順次	nach und nach
+次	じ	nächste, folgen	順次	nach und nach
+要	よう	wichtig, notwendig	要因	Ursache
+因	いん	Ursache, Faktor	要因	Ursache
+知	ち	wissen, Kenntnis	知名度	Bekanntheitsgrad
+格	かく	Rang, Status	格段	deutlich, erheblich
+常	つね	gewöhnlich, ständig	常に	immer, ständig
+析	せき	analysieren, zerlegen	分析	Analyse
+寧	ねい	sorgfältig, höflich	丁寧	sorgfältig, höflich
+共	きょう	gemeinsam, zusammen	共感	Mitgefühl, Zustimmung
+情	じょう	Gefühl, Emotion	同情	Mitleid
+性	せい	Eigenschaft, Natur	一過性	vorübergehend
+書	しょ	schreiben, Schrift	書道	Kalligrafie
+都	と	Hauptstadt, Metropole	都市	Stadt
+勢	ぜい	Kraft, Einfluss	大勢	viele Menschen
+訪	おとず	besuchen, aufsuchen	訪れる	besuchen
+王	おう	König	王子	Prinz
+醸	じょう	brauen, gären	醸造	Brauen
+蛇	じゃ	Schlange	蛇口	Wasserhahn
+口	ぐち	Mund, Öffnung	蛇口	Wasserhahn
+幕	まく	Vorhang, Beginn	開幕	Eröffnung
+宣	せん	verkünden, erklären	宣言	Erklärung, Ankündigung
+本	ほん	Ursprung, Buch	本場	Ursprungsort
+聞	き	hören, fragen	聞けば	wenn man hört
+光	こう	Licht	光景	Anblick
+結	けつ	binden, verbinden	集結	sich versammeln
+祥	しょう	gutes Omen, Glück	発祥	Ursprung
+最	さい	am meisten, maximal	最大	maximal, größt
+催	かい	veranstalten, drängen	開催	veranstalten
+現	げん	erscheinen, gegenwärtig	現在	derzeit
+在	ざい	existieren, sich befinden	現在	derzeit
+唯	ゆい	nur, einzig	唯一	der einzige
+濡	ぬ	nass werden	濡れている	nass sein
+麻	ま	Hanf, Leinen	麻由	Vorname (Mayu)
+由	ゆ	Grund, Herkunft	麻由	Vorname (Mayu)
+衣	い	Kleidung	結衣	Vorname (Yui)
+優	ゆ	überlegen, sanft	優衣	Vorname (Yui)
+思	おも	denken, fühlen	思い浮かべる	sich vorstellen, ins Gedächtnis rufen
+浮	う	schwimmen, auftauchen	思い浮かべる	sich vorstellen, ins Gedächtnis rufen
+泉	せん	Quelle, Springbrunnen	源泉徴収	Lohnsteuerabzug
+徴	ちょう	einziehen, Zeichen	源泉徴収	Lohnsteuerabzug
+油	あぶ	Öl	油揚げ	frittierter Tofu
+揚	あ	anheben, frittieren	油揚げ	frittierter Tofu
+脂	あぶら	Fett	脂	Fett
+碗	わん	Schale, Schüssel	茶碗蒸し	gedämpftes Eigericht
+珍	めずら	selten, ungewöhnlich	珍しい	selten
+修	しゅう	reparieren, verbessern	修理	Reparatur
+直	なお	gerade, reparieren	直す	reparieren
+徒	と	Schüler, Gefolge	徒歩	zu Fuß
+歩	ほ	gehen, Schritt	徒歩	zu Fuß
+恋	こい	Liebe, Sehnsucht	恋しい	vermissen
+懐	なつ	Erinnerung, vertraut	懐かしい	nostalgisch, vertraut
+住	じゅう	wohnen	住所	Adresse
+哲	てつ	Philosophie, Weisheit	哲学者	Philosoph
+賛	さん	Zustimmung, loben	賛成	Zustimmung
+低	てい	niedrig	最低賃金	Mindestlohn
+賃	ちん	Lohn, Miete	最低賃金	Mindestlohn
+費	ひ	Kosten, Ausgaben	人件費	Personalkosten
+越	えつ	überqueren, überschreiten	上越新幹線	Joetsu-Hochgeschwindigkeitszuglinie
+画	が	Bild, planen	SF映画	Science-Fiction-Film
+両	りょう	beide	両手がふさがれた	beide Hände voll haben
+悠	ゆう	ruhig, gelassen	悠々と	ruhig, ohne Mühe
+顔	かお	Gesicht	顔認証	Gesichtserkennung
+証	しょう	Beweis, Nachweis	顔認証	Gesichtserkennung
+既	き	bereits, schon	既存	bereits vorhanden
+登	とう	steigen, auftreten	登場	erster Auftritt
+目	め	Auge, Ziel	目指す	anstreben
+指	ざ	Finger, zeigen	目指す	anstreben
+眼	まな	Auge (organisch)	眼差し	Blick
+差	ざ	Unterschied, zeigen	眼差し	Blick
+畑	はたけ	Feld, Acker	畑	Feld, Acker
+没	ぼつ	untergehen, verschwinden	出没	plötzlich auftauchen
+襲	おそ	angreifen, überfallen	襲う	angreifen
+門	もん	Tor	門限	Ausgangssperre (Uhrzeit)
+去	こ	vergehen, weggehen	過去最多	höchster Wert bisher
+多	た	viel, zahlreich	過去最多	höchster Wert bisher
+農	のう	Landwirtschaft, Bauer	農林水産省	Landwirtschaftsministerium
+投	な	werfen, einsetzen	投げる	werfen
+応	おう	reagieren, antworten	対応にあたる	die Verantwortung für Maßnahmen übernehmen
+獲	かく	fangen, erbeuten	捕獲	einfangen
+衛	えい	verteidigen, schützen	自衛隊	Selbstverteidigungsstreitkräfte
+隊	たい	Truppe, Einheit	自衛隊	Selbstverteidigungsstreitkräfte
+町	まち	Stadt, Viertel	新町	neuer Stadtteil
+表	ひょう	Oberfläche, ausdrücken	表現	Ausdruck
+招	しょう	einladen, herbeirufen	招待される	eingeladen werden
+縁	えん	Schicksal, Verbindung	縁起物	Glücksbringer
+起	ぎ	aufstehen, entstehen	縁起物	Glücksbringer
+塩	しお	Salz	塩漬け	Einsalzen
+漬	づ	einlegen, einweichen	塩漬け	Einsalzen
+干	ぼ	trocknen	天日干し	in der Sonne trocknen
+白	さゆ	weiß	白湯	warmes Wasser
+病	びょう	Krankheit	無病息災	gesund und ohne Krankheiten
+授	じゅ	verleihen, unterrichten	授与品	geweihter Gegenstand
+与	よ	geben, gewähren	授与品	geweihter Gegenstand
+品	ひん	Ware, Gegenstand	授与品	geweihter Gegenstand
+袋	ふくろ	Beutel, Tüte	袋	Tüte, Beutel
+鍋	なべ	Topf, Eintopfgericht	鍋	Topf, Eintopfgericht
+脇	わき	Neben, Seite	脇	direkt neben
+有	ゆう	haben, existieren	国有林	Staatswald
+弾	だん	Kugel, Geschoss	防弾チョッキ	kugelsichere Weste
+備	び	vorbereiten, ausrüsten	装備	Ausrüstung
+搬	はん	transportieren, tragen	運搬	transportieren
+訓	くん	belehren, trainieren	訓練	Training
+練	れん	üben, trainieren	訓練	Training
+村	そん	Dorf	市町村	Gemeinden und Städte
+拡	かく	ausdehnen, erweitern	拡大	Ausweitung, Vergrößerung
+駆	か	rennen, antreiben	駆け抜ける	hindurchrennen
+抜	ぬ	herausziehen, durchdringen	駆け抜ける	hindurchrennen
+軽	かる	leicht	軽々	mühelos
+撮	さつ	aufnehmen, fotografieren	撮影	fotografieren, filmen
+影	えい	Schatten, Bild	撮影	fotografieren, filmen
+響	きょう	widerhallen, Einfluss	影響	Einfluss
+職	しょく	Beruf, Anstellung	定年退職	Ruhestand (wegen Altersgrenze)
+豆	まめ	Bohne	豆大福	Reiskuchen mit Bohnenfüllung
+薩	さつ	Satsuma (Region)	薩摩	alter Name für Kagoshima
+摩	ま	reiben, Satsuma	薩摩	alter Name für Kagoshima
+野	の	Feld, Ebene	北野天満宮	Kitano-Tenmangū-Schrein
+替	たい	wechseln, ersetzen	交替	交替
+灯	とう	Licht, Lampe	懐中電灯	Taschenlampe
+往	おう	gehen, hin und zurück	立ち往生	feststecken, nicht weiterkönnen
+太	たい	dick, groß	太平洋	Pazifik
+洋	よう	Ozean, Westen	太平洋	Pazifik
+冬	ふゆ	Winter	冬型の気圧配置	wintertypische Wetterlage
+型	がた	Typ, Form	冬型の気圧配置	wintertypische Wetterlage
+圧	あつ	Druck	冬型の気圧配置	wintertypische Wetterlage
+空	くう	Himmel, leer	上空	Luftraum; Höhe über dem Boden
+乗	の	steigen, fahren	乗り過ごす	eine Station verpassen
+声	ごえ	Stimme	鼻声	näselnde Stimme
+旅	りょ	Reise	旅行	Reise
+復	ふく	wiederherstellen, wiederholen	復習する	wiederholen
+晩	ばん	Abend, spät	朝晩と昼の気温差が激しい	Der Temperaturunterschied ist stark
+昼	ひる	Mittag, Tag	朝晩と昼の気温差が激しい	Der Temperaturunterschied ist stark
+温	おん	warm, Temperatur	朝晩と昼の気温差が激しい	Der Temperaturunterschied ist stark
+揺	ゆ	schwanken, wackeln	激しい地震・激しい揺れ	starkes Erdbeben, starkes Beben
+耐	たい	aushalten, widerstehen	耐震	Erdbebensicherheit
+数	すう	Zahl, zählen	手数料	Gebühr
+茨	いばら	Dornengestrüpp	茨	Dornengestrüpp
+質	しつ	Qualität, Beschaffenheit	性質	Eigenschaft, Beschaffenheit
+非	ひ	nicht, un-	非火山性温泉	nicht-vulkanische heiße Quelle
+川	かわ	Fluss	白川村	Dorf Shirakawa
+掌	しょう	Handfläche	合掌造り	Gasshō-Bauweise
+斜	しゃ	schräg, schief	急斜面	steiler Hang
+毎	まい	jeder	毎週日曜日	jeden Sonntag
+週	しゅう	Woche	毎週日曜日	jeden Sonntag
+曜	よう	Wochentag	毎週日曜日	jeden Sonntag
+飲	の	trinken	飲む	trinken
+雲	いずも	Wolke	出雲大社	Izumo-Schrein
+社	たいしゃ	Schrein, Firma	出雲大社	Izumo-Schrein
+縄	なわ	Seil	しめ縄	Shintō-Seil
+鳥	とっとり	Vogel	鳥取砂丘	Tottori-Sanddünen
+丘	きゅう	Hügel	鳥取砂丘	Tottori-Sanddünen
+厨	ちゅう	Küche (Großküche)	厨房	Küche (Großküche)
+房	ぼう	Raum, Kammer	厨房	Küche (Großküche)
+酸	さん	Säure	二酸化炭素	Kohlendioxid
+炭	たん	Kohle	二酸化炭素	Kohlendioxid
+素	そ	Element, Grundlage	二酸化炭素	Kohlendioxid
+濃	こ	dick, konzentriert	濃い	dick, stark, konzentriert
+療	りょう	Behandlung, Therapie	療養	Kur, medizinische Behandlung
+正	せい	richtig, gerecht	公正取引委員会	Fair-Trade-Kommission
+引	いん	ziehen, handeln	公正取引委員会	Fair-Trade-Kommission
+委	い	anvertrauen, delegieren	公正取引委員会	Fair-Trade-Kommission
+員	いん	Mitglied, Personal	公正取引委員会	Fair-Trade-Kommission
+全	ぜん	alles, ganz	全員	alle (Personen)
+億	おく	hundert Millionen	一億	hundert Millionen
